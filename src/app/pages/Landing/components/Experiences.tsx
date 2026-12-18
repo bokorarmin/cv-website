@@ -18,6 +18,38 @@ import { Reveal } from '../../../components/Reveal';
 import { SectionHeading } from '../../../components/SectionHeading';
 import { Experience, useExperiences } from '../../../data/useExperiences';
 
+/** Room left for the floating header, matching `section[id]` scroll margin. */
+const HEADER_OFFSET = 96;
+
+/**
+ * After a row opens (and the one above it has closed), scroll so the opened
+ * row starts at the top of the screen. Waits until the rows stop moving.
+ */
+const scrollToWhenSettled = (el: HTMLElement) => {
+  const startedAt = performance.now();
+  let lastTop = el.getBoundingClientRect().top;
+  let stillFrames = 0;
+
+  const step = () => {
+    const top = el.getBoundingClientRect().top;
+    stillFrames = Math.abs(top - lastTop) < 0.5 ? stillFrames + 1 : 0;
+    lastTop = top;
+    if (stillFrames < 5 && performance.now() - startedAt < 1500) {
+      requestAnimationFrame(step);
+      return;
+    }
+    const reduceMotion = window.matchMedia(
+      '(prefers-reduced-motion: reduce)'
+    ).matches;
+    window.scrollTo({
+      top: window.scrollY + top - HEADER_OFFSET,
+      behavior: reduceMotion ? 'instant' : 'smooth',
+    });
+  };
+  // Start after the click has re-rendered and the rows begin to move
+  setTimeout(() => requestAnimationFrame(step), 50);
+};
+
 const ExperienceRow = ({
   experience,
   index,
@@ -53,7 +85,11 @@ const ExperienceRow = ({
       }}
     >
       <ButtonBase
-        onClick={onToggle}
+        onClick={(event) => {
+          const row = event.currentTarget.parentElement;
+          if (!open && row) scrollToWhenSettled(row);
+          onToggle();
+        }}
         aria-expanded={open}
         aria-controls={panelId}
         sx={{
