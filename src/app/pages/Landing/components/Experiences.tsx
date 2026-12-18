@@ -168,18 +168,28 @@ const ExperienceRow = ({
                     spacing={1.5}
                     alignItems="flex-start"
                   >
-                    <Box
+                    {/* One text line tall, so the dot centers on the first line */}
+                    <Typography
                       component="span"
+                      variant="body1"
                       aria-hidden
                       sx={{
-                        mt: '0.6em',
-                        width: 6,
-                        height: 6,
+                        display: 'inline-flex',
+                        alignItems: 'center',
                         flexShrink: 0,
-                        borderRadius: '50%',
-                        bgcolor: theme.palette.secondary.main,
+                        '&::before': { content: '"\\200B"', width: 0 },
                       }}
-                    />
+                    >
+                      <Box
+                        component="span"
+                        sx={{
+                          width: 6,
+                          height: 6,
+                          borderRadius: '50%',
+                          bgcolor: theme.palette.secondary.main,
+                        }}
+                      />
+                    </Typography>
                     <Typography
                       variant="body1"
                       sx={{ color: theme.palette.text.secondary }}
