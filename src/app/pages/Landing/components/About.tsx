@@ -19,8 +19,9 @@ export const About = () => {
   );
 
   const traits = [
-    t('landing.profile.traits.creative'),
-    t('landing.profile.traits.innovative'),
+    t('landing.profile.traits.endToEnd'),
+    t('landing.profile.traits.webMobile'),
+    t('landing.profile.traits.devops'),
   ];
 
   return (
@@ -64,7 +65,13 @@ export const About = () => {
             >
               {rest}
             </Typography>
-            <Stack direction="row" spacing={1.5} sx={{ mt: 4 }} flexWrap="wrap">
+            <Stack
+              direction="row"
+              spacing={1.5}
+              useFlexGap
+              sx={{ mt: 4 }}
+              flexWrap="wrap"
+            >
               {traits.map((trait) => (
                 <Box
                   key={trait}

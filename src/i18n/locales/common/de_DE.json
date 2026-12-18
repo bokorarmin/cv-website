@@ -17,8 +17,7 @@
       "title": {
         "experience": "Erfahrung",
         "footer": "Kontakt",
-        "profile": "Profil",
-        "skills": "Fähigkeiten"
+        "profile": "Profil"
       }
     },
     "theme": "Design",
@@ -66,23 +65,24 @@
         "resp2": "Erlernen effektiver Teamarbeit in einem Entwicklerteam",
         "resp3": "Teilnahme an Code-Reviews und Pair-Programming"
       },
-      "label": "Beruflicher Werdegang",
-      "subtitle": "Meine berufliche Erfahrung und die wichtigsten Stationen meiner Laufbahn. Ausführliche Beschreibung im Lebenslauf.",
+      "label": "Werdegang",
+      "subtitle": "Wo ich gearbeitet habe und was ich dort umgesetzt habe. Alle Details stehen im Lebenslauf zum Herunterladen.",
       "title": "Berufserfahrung"
     },
     "profile": {
-      "aboutMe": "Ich bin ein leidenschaftlicher und energiegeladener {{age}}-Jähriger, der stolz auf die Arbeit ist, die er leistet, und auf das Unternehmen, für das er arbeitet. Als empathischer Kommunikator mit starken zwischenmenschlichen Fähigkeiten knüpfe ich leicht Kontakt zu Menschen aus allen Lebensbereichen und fühle mich besonders wohl in kollaborativen Umgebungen. Ich glaube daran, eine starke, unterstützende Gemeinschaft am Arbeitsplatz aufzubauen und mein Wissen und meine Fähigkeiten als Softwareentwickler zu nutzen, um einen bedeutenden, positiven Einfluss zu schaffen. Für mich bedeutet Erfolg nicht nur, großartigen Code zu schreiben – sondern gemeinsam etwas aufzubauen, das anderen wirklich hilft.",
+      "aboutMe": "Ich bin ein {{age}}-jähriger Full-Stack-Entwickler und begleite Produkte von der ersten Architekturskizze bis zum Release im Web und als native Mobile-App. Auch die CI/CD-Pipelines und die Infrastruktur, die sie am Laufen halten, richte ich selbst ein. Ich habe große Datenmigrationen geleitet, öffentliche Plattformen gestartet und KI in bestehende Systeme integriert. Mit Entwicklern arbeite ich genauso gern zusammen wie mit nicht-technischen Kollegen, und am wichtigsten ist mir, Dinge zu bauen, die den Menschen, die sie nutzen, wirklich helfen.",
       "alt": "profile_img",
-      "label": "Lerne mich kennen",
+      "label": "Profil",
       "title": "Über mich",
       "traits": {
-        "creative": "Kreativ",
-        "innovative": "Innovativ"
+        "endToEnd": "Alles aus einer Hand",
+        "webMobile": "Web & Mobile",
+        "devops": "DevOps & CI/CD"
       }
     },
     "hero": {
       "greeting": "Hallo, ich bin",
-      "intro": "Ich baue skalierbare, produktionsreife Web- und Mobile-Apps — samt CI/CD und der Infrastruktur, die sie am Laufen hält.",
+      "intro": "Full-Stack-Entwickler in Budapest. Ich baue Web- und Mobile-Apps von Anfang bis Ende, samt CI/CD und der Infrastruktur dahinter. Diese Seite ist mein Lebenslauf: wo ich gearbeitet habe, was ich umgesetzt habe und wie du mich erreichst.",
       "ctaContact": "Kontakt aufnehmen",
       "stats": {
         "companies": "Unternehmen",
@@ -93,9 +93,9 @@
     },
     "contact": {
       "label": "Kontakt",
-      "title": "Lass uns etwas",
-      "titleAccent": "gemeinsam bauen.",
-      "subtitle": "Ein Projekt, eine Stelle oder einfach eine Idee? Schreib mir jederzeit."
+      "title": "Suchst du einen",
+      "titleAccent": "Entwickler?",
+      "subtitle": "Du stellst ein oder planst ein Projekt? Schreib mir oder ruf an. Meinen vollständigen Lebenslauf kannst du unten herunterladen."
     }
   }
 }

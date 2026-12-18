@@ -17,8 +17,7 @@
       "title": {
         "experience": "Expérience",
         "footer": "Contact",
-        "profile": "Profil",
-        "skills": "Compétences"
+        "profile": "Profil"
       }
     },
     "theme": "Thème",
@@ -66,23 +65,24 @@
         "resp2": "Apprentissage du travail d’équipe au sein d’un groupe de développement",
         "resp3": "Participation à des revues de code et à du pair programming"
       },
-      "label": "Parcours professionnel",
-      "subtitle": "Mon expérience professionnelle et les moments forts de ma carrière. Description détaillée dans le CV.",
+      "label": "Parcours",
+      "subtitle": "Où j’ai travaillé et ce que j’y ai livré. Tous les détails figurent dans le CV à télécharger.",
       "title": "Expérience professionnelle"
     },
     "profile": {
-      "aboutMe": "Je suis un jeune de {{age}} ans passionné et plein d’énergie, fier du travail que j’accomplis et de l’entreprise que je représente. En tant que communicant empathique doté de fortes compétences interpersonnelles, je me connecte facilement avec des personnes de tous horizons et je m’épanouis dans les environnements collaboratifs. Je crois en l’importance de construire une communauté solide et bienveillante au travail, et d’utiliser mes compétences de développeur pour créer un impact positif et significatif. Pour moi, la réussite ne se résume pas à écrire du bon code – c’est travailler ensemble pour construire quelque chose qui aide réellement les autres.",
+      "aboutMe": "Je suis un développeur full-stack de {{age}} ans qui mène les produits du premier schéma d’architecture jusqu’à leur mise en ligne sur le web et en application mobile native. Je mets aussi en place les pipelines CI/CD et l’infrastructure qui les font tourner. J’ai dirigé d’importantes migrations de données, lancé des plateformes publiques et intégré l’IA dans des systèmes existants. Je travaille aussi aisément avec des développeurs qu’avec des collègues non techniques, et ce qui compte le plus pour moi, c’est de construire des outils qui aident vraiment leurs utilisateurs.",
       "alt": "profile_img",
-      "label": "Apprenez à me connaître",
+      "label": "Profil",
       "title": "À propos de moi",
       "traits": {
-        "creative": "Créatif",
-        "innovative": "Innovant"
+        "endToEnd": "Livraison de bout en bout",
+        "webMobile": "Web et mobile",
+        "devops": "DevOps et CI/CD"
       }
     },
     "hero": {
       "greeting": "Bonjour, je suis",
-      "intro": "Je conçois des applications web et mobiles évolutives et prêtes pour la production — ainsi que le CI/CD et l’infrastructure qui les font tourner.",
+      "intro": "Développeur full-stack à Budapest. Je conçois des applications web et mobiles de bout en bout, ainsi que le CI/CD et l’infrastructure qui les font tourner. Cette page est mon CV : où j’ai travaillé, ce que j’ai livré et comment me joindre.",
       "ctaContact": "Me contacter",
       "stats": {
         "companies": "Entreprises",
@@ -93,9 +93,9 @@
     },
     "contact": {
       "label": "Contact",
-      "title": "Construisons quelque chose",
-      "titleAccent": "ensemble.",
-      "subtitle": "Un projet, un poste ou simplement une idée ? Ma boîte de réception est toujours ouverte."
+      "title": "Vous cherchez un",
+      "titleAccent": "développeur ?",
+      "subtitle": "Vous recrutez ou avez un projet en tête ? Écrivez-moi ou appelez-moi. Mon CV complet est à télécharger ci-dessous."
     }
   }
 }

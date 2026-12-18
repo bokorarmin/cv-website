@@ -65,23 +65,24 @@
         "resp2": "Hatékony csapatmunka és együttműködés gyakorlása",
         "resp3": "Részvétel kódfelülvizsgálatokon és páros programozásban"
       },
-      "label": "Karrierutam",
-      "subtitle": "Szakmai tapasztalataim és pályám fontosabb állomásai. Részletes leírás az önéletrajzban.",
+      "label": "Karrier",
+      "subtitle": "Hol dolgoztam, és mit szállítottam le ott. A letölthető önéletrajzban minden részlet megtalálható.",
       "title": "Munkatapasztalat"
     },
     "profile": {
-      "aboutMe": "Szenvedélyes és energikus, {{age}} éves fejlesztő vagyok, aki nagy büszkeséggel végzi a munkáját és képviseli a munkahelyét. Empatikus kommunikátorként és erős emberi készségekkel könnyen kapcsolódom különböző hátterű emberekhez, és kifejezetten jól érzem magam együttműködésre építő környezetben. Hiszek abban, hogy erős és támogató közösséget kell építeni a munkahelyen, és hogy fejlesztőként a tudásomat arra kell használnom, hogy valódi, pozitív hatást hozzak létre. Számomra a siker nem csak a jó kódról szól – hanem arról, hogy együtt olyan dolgokat építünk, amelyek valóban segítenek másoknak.",
+      "aboutMe": "{{age}} éves full-stack fejlesztő vagyok, aki az első architektúra-vázlattól egészen a webes és natív mobilos kiadásig viszi végig a termékeket. A futtatásukhoz szükséges CI/CD-folyamatokat és infrastruktúrát is én állítom fel. Vezettem nagy adatmigrációt, indítottam publikus platformokat, és integráltam AI-t meglévő rendszerekbe. Ugyanolyan jól együttműködöm fejlesztőkkel, mint nem technikai kollégákkal, és az a legfontosabb számomra, hogy olyat építsek, ami valóban segít a felhasználóknak.",
       "alt": "profile_img",
-      "label": "Ismerj meg",
+      "label": "Profil",
       "title": "Rólam",
       "traits": {
-        "creative": "Kreatív",
-        "innovative": "Innovatív"
+        "endToEnd": "Teljes fejlesztési ciklus",
+        "webMobile": "Web és mobil",
+        "devops": "DevOps és CI/CD"
       }
     },
     "hero": {
       "greeting": "Szia, én vagyok",
-      "intro": "Skálázható, éles használatra kész web- és mobilalkalmazásokat építek — a mögöttük futó CI/CD-vel és infrastruktúrával együtt.",
+      "intro": "Full-stack fejlesztő vagyok Budapesten. Web- és mobilalkalmazásokat építek az elejétől a végéig, a mögöttük futó CI/CD-vel és infrastruktúrával együtt. Ez az oldal az önéletrajzom: hol dolgoztam, mit szállítottam le, és hogyan érsz el.",
       "ctaContact": "Írj nekem",
       "stats": {
         "companies": "Cég",
@@ -92,9 +93,9 @@
     },
     "contact": {
       "label": "Kapcsolat",
-      "title": "Építsünk valamit",
-      "titleAccent": "együtt.",
-      "subtitle": "Van egy projekted, egy pozíciód vagy csak egy ötleted? Írj bátran."
+      "title": "Fejlesztőt",
+      "titleAccent": "keresel?",
+      "subtitle": "Csapatot bővítesz, vagy van egy projekted? Írj e-mailt vagy hívj fel. A teljes önéletrajzom lent letölthető."
     }
   }
 }

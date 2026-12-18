@@ -65,23 +65,24 @@
         "resp2": "Learned how to work together as part of a development team",
         "resp3": "Participated in code reviews and pair programming"
       },
-      "label": "Career Journey",
-      "subtitle": "My professional experience and career highlights. Detailed description in CV.",
-      "title": "Work Experience"
+      "label": "Career",
+      "subtitle": "Where I've worked and what I delivered there. The downloadable CV has the full details.",
+      "title": "Work experience"
     },
     "profile": {
-      "aboutMe": "I'm a passionate and energetic {{age}}-year-old with a deep sense of pride in the work I do and the company I work for. As an empathetic communicator with strong interpersonal skills, I connect easily with people from all walks of life and thrive in collaborative environments. I believe in building a strong, supportive community at work and using my knowledge and skills as a software developer to create meaningful, positive impact. For me, success is not just about writing great code - it's about working together to build something that truly helps others.",
+      "aboutMe": "I'm a {{age}}-year-old full-stack developer who takes products from the first architecture sketch all the way to web and native mobile releases. I also set up the CI/CD pipelines and infrastructure that keep them running. I've led large data migrations, launched public-facing platforms and integrated AI into existing systems. I work just as comfortably with developers as with non-technical colleagues, and I care most about building things that genuinely help the people who use them.",
       "alt": "profile_img",
-      "label": "Get to know me",
-      "title": "About Me",
+      "label": "Profile",
+      "title": "About me",
       "traits": {
-        "creative": "Creative",
-        "innovative": "Innovative"
+        "endToEnd": "End-to-end delivery",
+        "webMobile": "Web & mobile",
+        "devops": "DevOps & CI/CD"
       }
     },
     "hero": {
       "greeting": "Hi, I'm",
-      "intro": "I build scalable, production-ready web and mobile apps — and the CI/CD and infrastructure that keep them running.",
+      "intro": "Full-stack developer in Budapest. I build web and mobile apps end to end, along with the CI/CD and infrastructure behind them. This page is my CV: where I've worked, what I've delivered, and how to reach me.",
       "ctaContact": "Get in touch",
       "stats": {
         "companies": "Companies",
@@ -92,9 +93,9 @@
     },
     "contact": {
       "label": "Contact",
-      "title": "Let's build something",
-      "titleAccent": "together.",
-      "subtitle": "Have a project, a role or just an idea? My inbox is always open."
+      "title": "Looking for a",
+      "titleAccent": "developer?",
+      "subtitle": "Hiring, or have a project in mind? Email or call me. My full CV is ready to download below."
     }
   }
 }
