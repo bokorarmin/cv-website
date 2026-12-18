@@ -1,6 +1,8 @@
 import CheckIcon from '@mui/icons-material/Check';
 import CloseIcon from '@mui/icons-material/Close';
+import DarkModeOutlinedIcon from '@mui/icons-material/DarkModeOutlined';
 import KeyboardArrowDownIcon from '@mui/icons-material/KeyboardArrowDown';
+import LightModeOutlinedIcon from '@mui/icons-material/LightModeOutlined';
 import {
   alpha,
   Box,
@@ -18,7 +20,7 @@ import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 
 import { SupportedI18nLng, supportedLngs } from '../../i18n/i18n';
-import { ThemeName, themes } from '../../theme/light/ligthTheme';
+import { ThemeName } from '../../theme/light/ligthTheme';
 import { useThemeName } from '../../theme/ThemeNameContext';
 import { useActiveSection } from '../hooks/useActiveSection';
 
@@ -60,27 +62,12 @@ const Logo = () => {
   );
 };
 
-const ThemeSwatch = ({
-  name,
-  size = 14,
-}: {
-  name: ThemeName;
-  size?: number;
-}) => {
-  const palette = themes[name].theme.palette;
-  return (
-    <Box
-      sx={{
-        width: size,
-        height: size,
-        borderRadius: '50%',
-        background: `linear-gradient(135deg, ${palette.primary.main} 50%, ${palette.secondary.main} 50%)`,
-        boxShadow: `0 0 0 2px ${palette.background.default}`,
-        flexShrink: 0,
-      }}
-    />
-  );
-};
+const THEME_ICONS = {
+  light: LightModeOutlinedIcon,
+  dark: DarkModeOutlinedIcon,
+} as const;
+
+const THEME_NAMES: ThemeName[] = ['light', 'dark'];
 
 export const Header = () => {
   const theme = useTheme();
@@ -91,9 +78,10 @@ export const Header = () => {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [langAnchor, setLangAnchor] = useState<HTMLElement | null>(null);
 
-  const themeNames = Object.keys(themes) as ThemeName[];
-  const nextTheme =
-    themeNames[(themeNames.indexOf(themeName) + 1) % themeNames.length];
+  const nextTheme: ThemeName = themeName === 'light' ? 'dark' : 'light';
+  const themeLabel = (name: ThemeName) =>
+    name === 'light' ? t('header.themeLight') : t('header.themeDark');
+  const CurrentThemeIcon = THEME_ICONS[themeName];
   const currentLng = (i18n.resolvedLanguage || i18n.language || 'en_EN').split(
     '_'
   )[0];
@@ -138,10 +126,10 @@ export const Header = () => {
 
   const controls = (
     <>
-      <Tooltip title={`${t('header.theme')}: ${themes[nextTheme].label}`}>
+      <Tooltip title={`${t('header.theme')}: ${themeLabel(nextTheme)}`}>
         <ButtonBase
           onClick={() => setThemeName(nextTheme)}
-          aria-label={`${t('header.theme')}: ${themes[nextTheme].label}`}
+          aria-label={`${t('header.theme')}: ${themeLabel(nextTheme)}`}
           sx={{
             height: 40,
             px: 1.5,
@@ -153,8 +141,8 @@ export const Header = () => {
             '&:hover': { bgcolor: alpha(theme.palette.text.primary, 0.06) },
           }}
         >
-          <ThemeSwatch name={themeName} size={16} />
-          {themes[themeName].label}
+          <CurrentThemeIcon sx={{ fontSize: 18 }} />
+          {themeLabel(themeName)}
         </ButtonBase>
       </Tooltip>
       <ButtonBase
@@ -487,21 +475,26 @@ export const Header = () => {
               ))}
             </Stack>
             <Stack direction="row" spacing={1}>
-              {themeNames.map((name) => (
-                <IconButton
-                  key={name}
-                  onClick={() => setThemeName(name)}
-                  aria-label={`${t('header.theme')}: ${themes[name].label}`}
-                  sx={{
-                    border:
-                      name === themeName
-                        ? `1px solid ${theme.palette.primary.contrastText}`
-                        : '1px solid transparent',
-                  }}
-                >
-                  <ThemeSwatch name={name} size={20} />
-                </IconButton>
-              ))}
+              {THEME_NAMES.map((name) => {
+                const Icon = THEME_ICONS[name];
+                return (
+                  <IconButton
+                    key={name}
+                    onClick={() => setThemeName(name)}
+                    aria-label={`${t('header.theme')}: ${themeLabel(name)}`}
+                    aria-pressed={name === themeName}
+                    sx={{
+                      color: 'inherit',
+                      border:
+                        name === themeName
+                          ? `1px solid ${theme.palette.primary.contrastText}`
+                          : '1px solid transparent',
+                    }}
+                  >
+                    <Icon sx={{ fontSize: 20 }} />
+                  </IconButton>
+                );
+              })}
             </Stack>
           </Stack>
         </Box>

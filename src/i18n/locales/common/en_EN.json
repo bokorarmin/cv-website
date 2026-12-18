@@ -21,6 +21,8 @@
       }
     },
     "theme": "Theme",
+    "themeLight": "Light",
+    "themeDark": "Dark",
     "menu": "Menu",
     "close": "Close"
   },

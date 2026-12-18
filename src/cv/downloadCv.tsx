@@ -5,18 +5,22 @@ import type { CvColors } from './CvDocument';
 
 export const CV_FILE_NAME = 'Bokor_Armin_CV.pdf';
 
-const colorsFromTheme = ({ palette }: Theme): CvColors => ({
-  primary: palette.primary.main,
-  onPrimary: palette.primary.contrastText,
-  accent: palette.secondary.main,
-  accentDark: palette.secondary.dark,
-  accentLight: palette.secondary.light,
-  background: palette.background.default,
-  paper: palette.background.paper,
-  text: palette.text.primary,
-  textMuted: palette.text.secondary,
-  divider: palette.divider,
-});
+const colorsFromTheme = ({ palette }: Theme): CvColors => {
+  const dark = palette.mode === 'dark';
+  return {
+    page: dark ? palette.background.default : '#FFFFFF',
+    // On the dark page a light band would glare, so it uses the raised surface
+    headerBg: dark ? palette.background.paper : palette.primary.main,
+    onHeader: dark ? palette.text.primary : palette.primary.contrastText,
+    nameAccent: dark ? palette.secondary.main : palette.secondary.light,
+    primary: palette.primary.main,
+    accent: palette.secondary.main,
+    companyText: dark ? palette.secondary.light : palette.secondary.dark,
+    text: palette.text.primary,
+    textMuted: palette.text.secondary,
+    divider: palette.divider,
+  };
+};
 
 /** Builds a fresh CV PDF in the current theme and downloads it. */
 export const downloadCv = async (theme: Theme) => {

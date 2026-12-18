@@ -4,8 +4,7 @@ import { ToolbarHeight } from '../commonThemeOptions.ts';
 import { fontFamily, getTypography } from '../typography.ts';
 
 import { bluePalette } from './bluePalette.ts';
-import { forestPalette } from './forestPalette.ts';
-import { lightPalette } from './lightPalette.ts';
+import { ravenPalette } from './ravenPalette.ts';
 
 const createAppTheme = (palette: PaletteOptions) =>
   createTheme({
@@ -46,14 +45,12 @@ const createAppTheme = (palette: PaletteOptions) =>
     },
   } as unknown as ThemeOptions);
 
-export const lightTheme = createAppTheme(lightPalette);
-export const blueTheme = createAppTheme(bluePalette);
-export const forestTheme = createAppTheme(forestPalette);
+export const lightTheme = createAppTheme(bluePalette);
+export const darkTheme = createAppTheme(ravenPalette);
 
 export const themes = {
-  sand: { label: 'Sand', theme: lightTheme },
-  blue: { label: 'Blue', theme: blueTheme },
-  forest: { label: 'Forest', theme: forestTheme },
+  light: lightTheme,
+  dark: darkTheme,
 } as const;
 
 export type ThemeName = keyof typeof themes;

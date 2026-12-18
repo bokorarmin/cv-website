@@ -21,6 +21,8 @@
       }
     },
     "theme": "Téma",
+    "themeLight": "Világos",
+    "themeDark": "Sötét",
     "menu": "Menü",
     "close": "Bezárás"
   },

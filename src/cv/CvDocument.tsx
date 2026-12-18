@@ -13,13 +13,17 @@ import type { ReactNode } from 'react';
 import { CvContent } from './cvContent';
 
 export interface CvColors {
+  /** Page background: white in light mode, the site's black in dark mode. */
+  page: string;
+  /** Name band at the top of page 1 and the text on it. */
+  headerBg: string;
+  onHeader: string;
+  /** The italic last name in the band. */
+  nameAccent: string;
   primary: string;
-  onPrimary: string;
   accent: string;
-  accentDark: string;
-  accentLight: string;
-  background: string;
-  paper: string;
+  /** Company names; must stay readable on the page background. */
+  companyText: string;
   text: string;
   textMuted: string;
   divider: string;
@@ -69,15 +73,15 @@ const makeStyles = (c: CvColors) =>
       fontFamily: 'Jakarta',
       fontSize: 8.3,
       color: c.text,
-      backgroundColor: '#FFFFFF',
+      backgroundColor: c.page,
       lineHeight: 1.4,
       paddingTop: PAGE_Y,
       paddingBottom: PAGE_Y,
     },
     header: {
       marginTop: -PAGE_Y,
-      backgroundColor: c.primary,
-      color: c.onPrimary,
+      backgroundColor: c.headerBg,
+      color: c.onHeader,
       flexDirection: 'row',
       alignItems: 'center',
       paddingVertical: 18,
@@ -99,12 +103,12 @@ const makeStyles = (c: CvColors) =>
       fontSize: 32,
       lineHeight: 1,
     },
-    nameLast: { fontStyle: 'italic', fontWeight: 400, color: c.accentLight },
+    nameLast: { fontStyle: 'italic', fontWeight: 400, color: c.nameAccent },
     title: {
       marginTop: 6,
       fontSize: 10,
       fontWeight: 600,
-      color: c.onPrimary,
+      color: c.onHeader,
     },
     headerContact: {
       marginLeft: 'auto',
@@ -112,7 +116,7 @@ const makeStyles = (c: CvColors) =>
       fontSize: 8,
     },
     headerContactRow: {
-      color: c.onPrimary,
+      color: c.onHeader,
       textDecoration: 'none',
       marginBottom: 2.2,
     },
@@ -151,7 +155,7 @@ const makeStyles = (c: CvColors) =>
     },
     company: {
       fontWeight: 600,
-      color: c.accentDark,
+      color: c.companyText,
       marginTop: 0.5,
       marginBottom: 2.5,
     },
