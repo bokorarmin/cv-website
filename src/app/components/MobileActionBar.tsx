@@ -12,6 +12,7 @@ import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 
 import { useDownloadCv } from '../../cv/useDownloadCv';
+import { shadowTint } from '../../theme/tones';
 import { CONTACT } from '../data/contact';
 
 /**
@@ -53,7 +54,7 @@ export const MobileActionBar = () => {
         backdropFilter: 'blur(16px) saturate(160%)',
         WebkitBackdropFilter: 'blur(16px) saturate(160%)',
         border: `1px solid ${theme.palette.divider}`,
-        boxShadow: `0 20px 40px -18px ${alpha(theme.palette.primary.dark, 0.55)}`,
+        boxShadow: `0 20px 40px -18px ${alpha(shadowTint(theme), 0.55)}`,
         transform: visible ? 'none' : 'translateY(140%)',
         opacity: visible ? 1 : 0,
         pointerEvents: visible ? 'auto' : 'none',

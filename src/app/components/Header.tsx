@@ -22,6 +22,7 @@ import { useTranslation } from 'react-i18next';
 import { SupportedI18nLng, supportedLngs } from '../../i18n/i18n';
 import { ThemeName } from '../../theme/light/ligthTheme';
 import { useThemeName } from '../../theme/ThemeNameContext';
+import { shadowTint } from '../../theme/tones';
 import { useActiveSection } from '../hooks/useActiveSection';
 
 const SECTION_IDS = ['about', 'experience', 'contact'];
@@ -109,7 +110,7 @@ export const Header = () => {
     backdropFilter: on ? 'blur(16px) saturate(160%)' : 'none',
     WebkitBackdropFilter: on ? 'blur(16px) saturate(160%)' : 'none',
     boxShadow: on
-      ? `0 10px 40px -12px ${alpha(theme.palette.primary.dark, 0.25)}`
+      ? `0 10px 40px -12px ${alpha(shadowTint(theme), 0.25)}`
       : 'none',
   });
 

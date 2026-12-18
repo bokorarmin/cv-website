@@ -1,7 +1,7 @@
 import { PaletteOptions } from '@mui/material';
 
 // Brand colors
-const raven = '#111111'; // Raven black
+const raven = '#0F1215'; // Raven black, a touch cool to sit with the blue
 const powderBlue = '#B0E0E6'; // Powder blue
 const poppy = '#DC343B'; // Poppy red
 
@@ -21,7 +21,7 @@ export const ravenPalette: PaletteOptions = {
   },
   background: {
     default: raven,
-    paper: '#1C1C1E',
+    paper: '#171C21',
   },
   success: {
     main: powderBlue,
@@ -47,10 +47,10 @@ export const ravenPalette: PaletteOptions = {
     dark: '#4E8A93',
     contrastText: raven,
   },
-  divider: '#2E2E32',
+  divider: '#29323A',
   text: {
     primary: '#F2F6F7',
-    secondary: '#A9B8BB',
+    secondary: '#A3B4BB',
     disabled: '#5E6668',
   },
   grey: {
@@ -60,9 +60,9 @@ export const ravenPalette: PaletteOptions = {
     300: '#93A1A4',
     400: '#6C787B',
     500: '#4D5658',
-    600: '#36393B',
-    700: '#2E2E32',
-    800: '#1C1C1E',
+    600: '#323B43',
+    700: '#29323A',
+    800: '#171C21',
     900: raven,
   },
 };

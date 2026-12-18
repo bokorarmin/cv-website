@@ -12,6 +12,7 @@ import {
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 
+import { accentText, shadowTint } from '../../../../theme/tones';
 import { Accent } from '../../../components/Accent';
 import { Reveal } from '../../../components/Reveal';
 import { SectionHeading } from '../../../components/SectionHeading';
@@ -42,7 +43,7 @@ const ExperienceRow = ({
             : theme.palette.divider
         }`,
         boxShadow: open
-          ? `0 30px 60px -45px ${alpha(theme.palette.primary.dark, 0.6)}`
+          ? `0 30px 60px -45px ${alpha(shadowTint(theme), 0.6)}`
           : 'none',
         overflow: 'hidden',
         transition: 'border-color 0.3s ease, box-shadow 0.4s ease',
@@ -104,7 +105,7 @@ const ExperienceRow = ({
             sx={{
               mt: 0.25,
               fontWeight: 600,
-              color: theme.palette.secondary.dark,
+              color: accentText(theme),
             }}
           >
             {experience.company}
