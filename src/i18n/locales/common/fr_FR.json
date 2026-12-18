@@ -17,7 +17,8 @@
       "title": {
         "experience": "Expérience",
         "footer": "Contact",
-        "profile": "Profil"
+        "profile": "Profil",
+        "skills": "Compétences"
       }
     },
     "theme": "Thème",
@@ -68,6 +69,40 @@
       "label": "Parcours",
       "subtitle": "Où j’ai travaillé et ce que j’y ai livré. Tous les détails figurent dans le CV à télécharger.",
       "title": "Expérience professionnelle"
+    },
+    "skills": {
+      "label": "Compétences",
+      "title": "Stack technique",
+      "subtitle": "Les langages, frameworks et outils que j’utilise au quotidien, avec mes points forts mis en avant.",
+      "core": "Stack principale",
+      "groups": {
+        "programming": "Programmation",
+        "frameworks": "Frameworks",
+        "devops": "DevOps",
+        "databases": "Bases de données",
+        "soft": "Savoir-être"
+      },
+      "items": {
+        "cicd": "Pipelines CI/CD",
+        "redundantInfra": "Infrastructure redondante à haute disponibilité",
+        "ownership": "Sens des responsabilités",
+        "communication": "Communication",
+        "collaboration": "Travail d’équipe",
+        "problemSolving": "Résolution de problèmes",
+        "adaptability": "Adaptabilité",
+        "empathy": "Empathie"
+      },
+      "languagesTitle": "Langues",
+      "languages": {
+        "hungarian": "Hongrois",
+        "english": "Anglais",
+        "spanish": "Espagnol"
+      },
+      "levels": {
+        "native": "Langue maternelle",
+        "fluent": "Courant",
+        "basic": "Notions"
+      }
     },
     "profile": {
       "aboutMe": "Je suis un développeur full-stack de {{age}} ans qui mène les produits du premier schéma d’architecture jusqu’à leur mise en ligne sur le web et en application mobile native. Je mets aussi en place les pipelines CI/CD et l’infrastructure qui les font tourner. J’ai dirigé d’importantes migrations de données, lancé des plateformes publiques et intégré l’IA dans des systèmes existants. Je travaille aussi aisément avec des développeurs qu’avec des collègues non techniques, et ce qui compte le plus pour moi, c’est de construire des outils qui aident vraiment leurs utilisateurs.",

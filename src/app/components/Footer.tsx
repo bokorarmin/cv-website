@@ -165,7 +165,7 @@ export const Footer = () => {
               variant="overline"
               sx={{ color: theme.palette.secondary.light, lineHeight: 1 }}
             >
-              03
+              04
             </Typography>
             <Box sx={{ width: 48, height: '1px', bgcolor: alpha(fg, 0.4) }} />
             <Typography variant="overline" sx={{ lineHeight: 1, opacity: 0.8 }}>

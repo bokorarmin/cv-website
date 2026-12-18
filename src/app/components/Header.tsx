@@ -25,7 +25,7 @@ import { useThemeName } from '../../theme/ThemeNameContext';
 import { shadowTint } from '../../theme/tones';
 import { useActiveSection } from '../hooks/useActiveSection';
 
-const SECTION_IDS = ['about', 'experience', 'contact'];
+const SECTION_IDS = ['about', 'experience', 'skills', 'contact'];
 
 /** Each language shown in its own name, so people can find theirs. */
 const LANGUAGE_NAMES: Record<SupportedI18nLng, string> = {
@@ -90,6 +90,7 @@ export const Header = () => {
   const navItems = [
     { id: 'about', label: t('header.navItems.title.profile') },
     { id: 'experience', label: t('header.navItems.title.experience') },
+    { id: 'skills', label: t('header.navItems.title.skills') },
     { id: 'contact', label: t('header.navItems.title.footer') },
   ];
 

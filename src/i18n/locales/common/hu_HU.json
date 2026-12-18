@@ -17,7 +17,8 @@
       "title": {
         "experience": "Tapasztalat",
         "footer": "Kapcsolat",
-        "profile": "Profil"
+        "profile": "Profil",
+        "skills": "Készségek"
       }
     },
     "theme": "Téma",
@@ -68,6 +69,40 @@
       "label": "Karrier",
       "subtitle": "Hol dolgoztam, és mit szállítottam le ott. A letölthető önéletrajzban minden részlet megtalálható.",
       "title": "Munkatapasztalat"
+    },
+    "skills": {
+      "label": "Készségek",
+      "title": "Technológiák",
+      "subtitle": "A nyelvek, keretrendszerek és eszközök, amelyekkel nap mint nap dolgozom. A legerősebbek kiemelve.",
+      "core": "Fő stack",
+      "groups": {
+        "programming": "Programozás",
+        "frameworks": "Keretrendszerek",
+        "devops": "DevOps",
+        "databases": "Adatbázisok",
+        "soft": "Soft skillek"
+      },
+      "items": {
+        "cicd": "CI/CD folyamatok",
+        "redundantInfra": "Redundáns, magas rendelkezésre állású infrastruktúra",
+        "ownership": "Felelősségvállalás",
+        "communication": "Kommunikáció",
+        "collaboration": "Együttműködés",
+        "problemSolving": "Problémamegoldás",
+        "adaptability": "Alkalmazkodóképesség",
+        "empathy": "Empátia"
+      },
+      "languagesTitle": "Nyelvek",
+      "languages": {
+        "hungarian": "Magyar",
+        "english": "Angol",
+        "spanish": "Spanyol"
+      },
+      "levels": {
+        "native": "Anyanyelv",
+        "fluent": "Folyékony",
+        "basic": "Alapfok"
+      }
     },
     "profile": {
       "aboutMe": "{{age}} éves full-stack fejlesztő vagyok, aki az első architektúra-vázlattól egészen a webes és natív mobilos kiadásig viszi végig a termékeket. A futtatásukhoz szükséges CI/CD-folyamatokat és infrastruktúrát is én állítom fel. Vezettem nagy adatmigrációt, indítottam publikus platformokat, és integráltam AI-t meglévő rendszerekbe. Ugyanolyan jól együttműködöm fejlesztőkkel, mint nem technikai kollégákkal, és az a legfontosabb számomra, hogy olyat építsek, ami valóban segít a felhasználóknak.",

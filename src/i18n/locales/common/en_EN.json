@@ -17,7 +17,8 @@
       "title": {
         "experience": "Experience",
         "footer": "Contact",
-        "profile": "Profile"
+        "profile": "Profile",
+        "skills": "Skills"
       }
     },
     "theme": "Theme",
@@ -68,6 +69,40 @@
       "label": "Career",
       "subtitle": "Where I've worked and what I delivered there. The downloadable CV has the full details.",
       "title": "Work experience"
+    },
+    "skills": {
+      "label": "Skills",
+      "title": "Tech stack",
+      "subtitle": "The languages, frameworks and tools I work with every day, with my strongest ones highlighted.",
+      "core": "Main stack",
+      "groups": {
+        "programming": "Programming",
+        "frameworks": "Frameworks",
+        "devops": "DevOps",
+        "databases": "Databases",
+        "soft": "Soft skills"
+      },
+      "items": {
+        "cicd": "CI/CD pipelines",
+        "redundantInfra": "Redundant, highly available infrastructure",
+        "ownership": "Ownership",
+        "communication": "Communication",
+        "collaboration": "Collaboration",
+        "problemSolving": "Problem-solving",
+        "adaptability": "Adaptability",
+        "empathy": "Empathy"
+      },
+      "languagesTitle": "Languages",
+      "languages": {
+        "hungarian": "Hungarian",
+        "english": "English",
+        "spanish": "Spanish"
+      },
+      "levels": {
+        "native": "Native",
+        "fluent": "Fluent",
+        "basic": "Basic"
+      }
     },
     "profile": {
       "aboutMe": "I'm a {{age}}-year-old full-stack developer who takes products from the first architecture sketch all the way to web and native mobile releases. I also set up the CI/CD pipelines and infrastructure that keep them running. I've led large data migrations, launched public-facing platforms and integrated AI into existing systems. I work just as comfortably with developers as with non-technical colleagues, and I care most about building things that genuinely help the people who use them.",

@@ -1,4 +1,10 @@
 import { BIRTH_DATE, yearsSince } from '../app/data/profile';
+import {
+  EDUCATION,
+  levelLabel,
+  SKILL_GROUPS,
+  SPOKEN_LANGUAGES,
+} from '../app/data/skills';
 
 export interface CvJob {
   role: string;
@@ -8,12 +14,6 @@ export interface CvJob {
   summary: string;
   highlights: string[];
   technologies: string[];
-}
-
-export interface CvSkillGroup {
-  label: string;
-  /** Strongest skills first; `core` ones are set in bold. */
-  items: { name: string; core?: boolean }[];
 }
 
 /**
@@ -111,76 +111,12 @@ export const getCvContent = (now = new Date()) => {
         technologies: ['JavaScript', 'Java', 'React', 'PostgreSQL', 'Docker'],
       },
     ] as CvJob[],
-    education: [
-      {
-        title: 'Full-Stack Development Program',
-        school: 'Codecool',
-        period: '2023 – 2024',
-        text: 'Intensive program covering frontend, backend and databases through team sprints, agile collaboration, hands-on projects and formal assessments.',
-      },
-    ],
-    skills: [
-      {
-        label: 'Programming',
-        items: [
-          { name: 'TypeScript', core: true },
-          { name: 'JavaScript', core: true },
-          { name: 'Kotlin', core: true },
-          { name: 'Java', core: true },
-          { name: 'Python' },
-          { name: 'Go' },
-        ],
-      },
-      {
-        label: 'Frameworks',
-        items: [
-          { name: 'React', core: true },
-          { name: 'NestJS', core: true },
-          { name: 'Spring Boot', core: true },
-          { name: 'Ktor', core: true },
-          { name: 'Capacitor' },
-          { name: 'Material UI' },
-          { name: 'Express.js' },
-          { name: 'Django' },
-          { name: 'Gin' },
-        ],
-      },
-      {
-        label: 'DevOps',
-        items: [
-          { name: 'CI/CD pipelines', core: true },
-          { name: 'Docker', core: true },
-          { name: 'Redundant, highly available infrastructure', core: true },
-          { name: 'Git' },
-        ],
-      },
-      {
-        label: 'Databases',
-        items: [
-          { name: 'PostgreSQL', core: true },
-          { name: 'Prisma', core: true },
-          { name: 'MySQL' },
-          { name: 'MariaDB' },
-          { name: 'MongoDB' },
-        ],
-      },
-      {
-        label: 'Soft skills',
-        items: [
-          { name: 'Ownership' },
-          { name: 'Communication' },
-          { name: 'Collaboration' },
-          { name: 'Problem-solving' },
-          { name: 'Adaptability' },
-          { name: 'Empathy' },
-        ],
-      },
-    ] as CvSkillGroup[],
-    spokenLanguages: [
-      { name: 'Hungarian', level: 'Native' },
-      { name: 'English', level: 'Fluent' },
-      { name: 'Spanish', level: 'Basic' },
-    ],
+    education: EDUCATION,
+    skills: SKILL_GROUPS,
+    spokenLanguages: SPOKEN_LANGUAGES.map((lang) => ({
+      name: lang.name,
+      level: levelLabel(lang.level),
+    })),
   };
 };
 

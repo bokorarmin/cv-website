@@ -17,7 +17,8 @@
       "title": {
         "experience": "Erfahrung",
         "footer": "Kontakt",
-        "profile": "Profil"
+        "profile": "Profil",
+        "skills": "Skills"
       }
     },
     "theme": "Design",
@@ -68,6 +69,40 @@
       "label": "Werdegang",
       "subtitle": "Wo ich gearbeitet habe und was ich dort umgesetzt habe. Alle Details stehen im Lebenslauf zum Herunterladen.",
       "title": "Berufserfahrung"
+    },
+    "skills": {
+      "label": "Skills",
+      "title": "Tech-Stack",
+      "subtitle": "Die Sprachen, Frameworks und Tools, mit denen ich täglich arbeite. Meine stärksten sind hervorgehoben.",
+      "core": "Haupt-Stack",
+      "groups": {
+        "programming": "Programmierung",
+        "frameworks": "Frameworks",
+        "devops": "DevOps",
+        "databases": "Datenbanken",
+        "soft": "Soft Skills"
+      },
+      "items": {
+        "cicd": "CI/CD-Pipelines",
+        "redundantInfra": "Redundante, hochverfügbare Infrastruktur",
+        "ownership": "Verantwortung",
+        "communication": "Kommunikation",
+        "collaboration": "Teamarbeit",
+        "problemSolving": "Problemlösung",
+        "adaptability": "Anpassungsfähigkeit",
+        "empathy": "Empathie"
+      },
+      "languagesTitle": "Sprachen",
+      "languages": {
+        "hungarian": "Ungarisch",
+        "english": "Englisch",
+        "spanish": "Spanisch"
+      },
+      "levels": {
+        "native": "Muttersprache",
+        "fluent": "Fließend",
+        "basic": "Grundkenntnisse"
+      }
     },
     "profile": {
       "aboutMe": "Ich bin ein {{age}}-jähriger Full-Stack-Entwickler und begleite Produkte von der ersten Architekturskizze bis zum Release im Web und als native Mobile-App. Auch die CI/CD-Pipelines und die Infrastruktur, die sie am Laufen halten, richte ich selbst ein. Ich habe große Datenmigrationen geleitet, öffentliche Plattformen gestartet und KI in bestehende Systeme integriert. Mit Entwicklern arbeite ich genauso gern zusammen wie mit nicht-technischen Kollegen, und am wichtigsten ist mir, Dinge zu bauen, die den Menschen, die sie nutzen, wirklich helfen.",
