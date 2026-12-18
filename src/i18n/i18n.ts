@@ -13,6 +13,13 @@ export const supportedLngs: SupportedI18nLng[] = [
 const fallbackLng: SupportedI18nLng = 'en_EN';
 
 export const initI18n = () => {
+  // Keep <html lang> in sync so search engines and screen readers see the right language
+  i18n.on('languageChanged', (lng) => {
+    if (typeof document !== 'undefined') {
+      document.documentElement.lang = lng.split('_')[0];
+    }
+  });
+
   void i18n
     .use(Backend)
     .use(initReactI18next)

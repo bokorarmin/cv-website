@@ -1,33 +1,15 @@
-import { Box } from '@mui/material';
-import { RefObject } from 'react';
+import { Container } from '@mui/material';
 
+import { About } from './components/About';
 import { Experiences } from './components/Experiences';
-import { Profile } from './components/Profile';
+import { Hero } from './components/Hero';
 
-interface LandingProps {
-  sectionRefs: {
-    bio: RefObject<HTMLDivElement | null>;
-    experience: RefObject<HTMLDivElement | null>;
-    skills: RefObject<HTMLDivElement | null>;
-  };
-}
-
-export const Landing = ({ sectionRefs }: LandingProps) => {
-  return (
-    <Box className="cursor-effect-active">
-      <Box
-        my={{ xs: 10, md: 0 }}
-        minHeight="100vh"
-        display="flex"
-        alignItems="center"
-        justifyContent="center"
-        ref={sectionRefs.bio}
-      >
-        <Profile />
-      </Box>
-      <Box ref={sectionRefs.experience}>
-        <Experiences />
-      </Box>
-    </Box>
-  );
-};
+export const Landing = () => (
+  <>
+    <Hero />
+    <Container maxWidth="lg">
+      <About />
+      <Experiences />
+    </Container>
+  </>
+);

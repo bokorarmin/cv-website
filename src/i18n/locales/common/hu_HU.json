@@ -9,7 +9,8 @@
       "linkedin": "LinkedIn",
       "phone": "Telefon"
     },
-    "tagline": "Full Stack fejlesztő"
+    "tagline": "Full Stack fejlesztő",
+    "backToTop": "Vissza a tetejére"
   },
   "header": {
     "navItems": {
@@ -18,14 +19,27 @@
         "footer": "Kapcsolat",
         "profile": "Profil"
       }
-    }
+    },
+    "theme": "Téma",
+    "menu": "Menü",
+    "close": "Bezárás"
   },
   "landing": {
     "experience": {
+      "exp0": {
+        "company": "Giggle",
+        "position": "Lead szoftverfejlesztő",
+        "period": "2026. április – Jelenleg",
+        "description": "A cég belső fejlesztőjeként vezetem a fejlesztést — a terméket teljes egészében én viszem, és koordinálom a külsős fejlesztőket, amikor a csapat bővül.",
+        "resp1": "A platform technikai irányának felelőse: architektúra, kódminőség, kiadások és a napi fejlesztés",
+        "resp2": "Külsős fejlesztők munkájának koordinálása és review-ja, hogy a fejlesztés a termékcélokkal összhangban haladjon",
+        "resp3": "A teljes alkalmazás infrastruktúrájának korszerűsítése redundáns, single point of failure nélküli felépítésre, a megbízhatóság és skálázhatóság érdekében",
+        "resp4": "CI/CD pipeline-ok és konténerizált (Docker) telepítések kiépítése, hogy minden változtatás automatikusan buildelődjön, tesztelődjön és élesedjen"
+      },
       "exp1": {
         "company": "Terc Kft.",
         "description": "A modern építőipar fejlesztése egy víziótól indulva.",
-        "period": "2024 – Jelenleg",
+        "period": "2024 – 2026. május",
         "position": "Full Stack fejlesztő",
         "resp1": "Skálázható webalkalmazások tervezése és fejlesztése",
         "resp2": "Több MVP és később éles rendszerré fejlődő alkalmazás megvalósítása egy kezdeti vízió alapján",
@@ -54,7 +68,7 @@
       "title": "Munkatapasztalat"
     },
     "profile": {
-      "aboutMe": "Szenvedélyes és energikus, 23 éves fejlesztő vagyok, aki nagy büszkeséggel végzi a munkáját és képviseli a munkahelyét. Empatikus kommunikátorként és erős emberi készségekkel könnyen kapcsolódom különböző hátterű emberekhez, és kifejezetten jól érzem magam együttműködésre építő környezetben. Hiszek abban, hogy erős és támogató közösséget kell építeni a munkahelyen, és hogy fejlesztőként a tudásomat arra kell használnom, hogy valódi, pozitív hatást hozzak létre. Számomra a siker nem csak a jó kódról szól – hanem arról, hogy együtt olyan dolgokat építünk, amelyek valóban segítenek másoknak.",
+      "aboutMe": "Szenvedélyes és energikus, {{age}} éves fejlesztő vagyok, aki nagy büszkeséggel végzi a munkáját és képviseli a munkahelyét. Empatikus kommunikátorként és erős emberi készségekkel könnyen kapcsolódom különböző hátterű emberekhez, és kifejezetten jól érzem magam együttműködésre építő környezetben. Hiszek abban, hogy erős és támogató közösséget kell építeni a munkahelyen, és hogy fejlesztőként a tudásomat arra kell használnom, hogy valódi, pozitív hatást hozzak létre. Számomra a siker nem csak a jó kódról szól – hanem arról, hogy együtt olyan dolgokat építünk, amelyek valóban segítenek másoknak.",
       "alt": "profile_img",
       "label": "Ismerj meg",
       "title": "Rólam",
@@ -62,6 +76,23 @@
         "creative": "Kreatív",
         "innovative": "Innovatív"
       }
+    },
+    "hero": {
+      "greeting": "Szia, én vagyok",
+      "intro": "Skálázható, éles használatra kész web- és mobilalkalmazásokat építek — a mögöttük futó CI/CD-vel és infrastruktúrával együtt.",
+      "ctaContact": "Írj nekem",
+      "stats": {
+        "companies": "Cég",
+        "technologies": "Használt technológia"
+      },
+      "currently": "Jelenleg",
+      "previously": "Korábban"
+    },
+    "contact": {
+      "label": "Kapcsolat",
+      "title": "Építsünk valamit",
+      "titleAccent": "együtt.",
+      "subtitle": "Van egy projekted, egy pozíciód vagy csak egy ötleted? Írj bátran."
     }
   }
 }

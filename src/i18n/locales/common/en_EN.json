@@ -9,7 +9,8 @@
       "linkedin": "LinkedIn",
       "phone": "Phone"
     },
-    "tagline": "Full Stack Developer"
+    "tagline": "Full Stack Developer",
+    "backToTop": "Back to top"
   },
   "header": {
     "navItems": {
@@ -18,14 +19,27 @@
         "footer": "Contact",
         "profile": "Profile"
       }
-    }
+    },
+    "theme": "Theme",
+    "menu": "Menu",
+    "close": "Close"
   },
   "landing": {
     "experience": {
+      "exp0": {
+        "company": "Giggle",
+        "position": "Lead Software Developer",
+        "period": "April 2026 – Present",
+        "description": "Leading development as the company’s in-house engineer — owning the product end to end and coordinating external developers when the team scales up.",
+        "resp1": "Own the technical direction of the platform: architecture, code quality, releases and day-to-day development",
+        "resp2": "Coordinate and review the work of external developers, keeping delivery aligned with product goals",
+        "resp3": "Upgrading the infrastructure behind the entire application into a redundant setup with no single point of failure, built for reliability and scale",
+        "resp4": "Building CI/CD pipelines and containerized (Docker) deployments, so every change is built, tested and shipped automatically"
+      },
       "exp1": {
         "company": "Terc kft.",
         "description": "Modernizing the construction industy one vision at a time.",
-        "period": "2024 - Present",
+        "period": "2024 – May 2026",
         "position": "Full Stack Developer",
         "resp1": "Architected and developed scalable web applications",
         "resp2": "Created multiple MVP and production-ready applications starting from a vision",
@@ -54,7 +68,7 @@
       "title": "Work Experience"
     },
     "profile": {
-      "aboutMe": "I'm a passionate and energetic 23-year-old with a deep sense of pride in the work I do and the company I work for. As an empathetic communicator with strong interpersonal skills, I connect easily with people from all walks of life and thrive in collaborative environments. I believe in building a strong, supportive community at work and using my knowledge and skills as a software developer to create meaningful, positive impact. For me, success is not just about writing great code - it's about working together to build something that truly helps others.",
+      "aboutMe": "I'm a passionate and energetic {{age}}-year-old with a deep sense of pride in the work I do and the company I work for. As an empathetic communicator with strong interpersonal skills, I connect easily with people from all walks of life and thrive in collaborative environments. I believe in building a strong, supportive community at work and using my knowledge and skills as a software developer to create meaningful, positive impact. For me, success is not just about writing great code - it's about working together to build something that truly helps others.",
       "alt": "profile_img",
       "label": "Get to know me",
       "title": "About Me",
@@ -62,6 +76,23 @@
         "creative": "Creative",
         "innovative": "Innovative"
       }
+    },
+    "hero": {
+      "greeting": "Hi, I'm",
+      "intro": "I build scalable, production-ready web and mobile apps — and the CI/CD and infrastructure that keep them running.",
+      "ctaContact": "Get in touch",
+      "stats": {
+        "companies": "Companies",
+        "technologies": "Technologies used"
+      },
+      "currently": "Currently",
+      "previously": "Previously"
+    },
+    "contact": {
+      "label": "Contact",
+      "title": "Let's build something",
+      "titleAccent": "together.",
+      "subtitle": "Have a project, a role or just an idea? My inbox is always open."
     }
   }
 }

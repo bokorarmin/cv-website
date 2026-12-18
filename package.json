@@ -16,6 +16,7 @@
     "@mui/icons-material": "^7.2.0",
     "@mui/material": "^7.0.2",
     "@mui/styled-engine-sc": "^7.0.2",
+    "@react-pdf/renderer": "^4.9.2",
     "eslint-config-prettier": "^10.1.2",
     "eslint-plugin-import": "^2.31.0",
     "eslint-plugin-prettier": "^5.2.6",
@@ -40,7 +41,7 @@
     "i18next-parser": "^9.0.2",
     "typescript": "~5.7.2",
     "typescript-eslint": "^8.26.1",
-    "vite-react-ssg": "^0.8.9",
-    "vite": "^6.3.1"
+    "vite": "^6.3.1",
+    "vite-react-ssg": "^0.8.9"
   }
 }

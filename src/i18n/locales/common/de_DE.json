@@ -9,7 +9,8 @@
       "linkedin": "LinkedIn",
       "phone": "Telefon"
     },
-    "tagline": "Full-Stack-Entwickler"
+    "tagline": "Full-Stack-Entwickler",
+    "backToTop": "Nach oben"
   },
   "header": {
     "navItems": {
@@ -19,14 +20,27 @@
         "profile": "Profil",
         "skills": "Fähigkeiten"
       }
-    }
+    },
+    "theme": "Design",
+    "menu": "Menü",
+    "close": "Schließen"
   },
   "landing": {
     "experience": {
+      "exp0": {
+        "company": "Giggle",
+        "position": "Lead Software Developer",
+        "period": "April 2026 – heute",
+        "description": "Ich leite die Entwicklung als interner Engineer des Unternehmens — verantworte das Produkt von Ende zu Ende und koordiniere externe Entwickler, wenn das Team wächst.",
+        "resp1": "Verantwortung für die technische Ausrichtung der Plattform: Architektur, Codequalität, Releases und tägliche Entwicklung",
+        "resp2": "Koordination und Review der Arbeit externer Entwickler, damit die Umsetzung zu den Produktzielen passt",
+        "resp3": "Modernisierung der Infrastruktur der gesamten Anwendung zu einem redundanten Setup ohne Single Point of Failure, ausgelegt auf Zuverlässigkeit und Skalierbarkeit",
+        "resp4": "Aufbau von CI/CD-Pipelines und containerisierten (Docker) Deployments, damit jede Änderung automatisch gebaut, getestet und ausgeliefert wird"
+      },
       "exp1": {
         "company": "Terc GmbH",
         "description": "Modernisierung der Bauindustrie – eine Vision nach der anderen.",
-        "period": "2024 – Gegenwart",
+        "period": "2024 – Mai 2026",
         "position": "Full-Stack-Entwickler",
         "resp1": "Architektur und Entwicklung skalierbarer Webanwendungen",
         "resp2": "Entwicklung mehrerer MVPs und produktionsreifer Anwendungen ausgehend von einer Vision",
@@ -55,7 +69,7 @@
       "title": "Berufserfahrung"
     },
     "profile": {
-      "aboutMe": "Ich bin ein leidenschaftlicher und energiegeladener 23-Jähriger, der stolz auf die Arbeit ist, die er leistet, und auf das Unternehmen, für das er arbeitet. Als empathischer Kommunikator mit starken zwischenmenschlichen Fähigkeiten knüpfe ich leicht Kontakt zu Menschen aus allen Lebensbereichen und fühle mich besonders wohl in kollaborativen Umgebungen. Ich glaube daran, eine starke, unterstützende Gemeinschaft am Arbeitsplatz aufzubauen und mein Wissen und meine Fähigkeiten als Softwareentwickler zu nutzen, um einen bedeutenden, positiven Einfluss zu schaffen. Für mich bedeutet Erfolg nicht nur, großartigen Code zu schreiben – sondern gemeinsam etwas aufzubauen, das anderen wirklich hilft.",
+      "aboutMe": "Ich bin ein leidenschaftlicher und energiegeladener {{age}}-Jähriger, der stolz auf die Arbeit ist, die er leistet, und auf das Unternehmen, für das er arbeitet. Als empathischer Kommunikator mit starken zwischenmenschlichen Fähigkeiten knüpfe ich leicht Kontakt zu Menschen aus allen Lebensbereichen und fühle mich besonders wohl in kollaborativen Umgebungen. Ich glaube daran, eine starke, unterstützende Gemeinschaft am Arbeitsplatz aufzubauen und mein Wissen und meine Fähigkeiten als Softwareentwickler zu nutzen, um einen bedeutenden, positiven Einfluss zu schaffen. Für mich bedeutet Erfolg nicht nur, großartigen Code zu schreiben – sondern gemeinsam etwas aufzubauen, das anderen wirklich hilft.",
       "alt": "profile_img",
       "label": "Lerne mich kennen",
       "title": "Über mich",
@@ -63,6 +77,23 @@
         "creative": "Kreativ",
         "innovative": "Innovativ"
       }
+    },
+    "hero": {
+      "greeting": "Hallo, ich bin",
+      "intro": "Ich baue skalierbare, produktionsreife Web- und Mobile-Apps — samt CI/CD und der Infrastruktur, die sie am Laufen hält.",
+      "ctaContact": "Kontakt aufnehmen",
+      "stats": {
+        "companies": "Unternehmen",
+        "technologies": "Technologien"
+      },
+      "currently": "Aktuell",
+      "previously": "Zuvor"
+    },
+    "contact": {
+      "label": "Kontakt",
+      "title": "Lass uns etwas",
+      "titleAccent": "gemeinsam bauen.",
+      "subtitle": "Ein Projekt, eine Stelle oder einfach eine Idee? Schreib mir jederzeit."
     }
   }
 }

@@ -1,81 +1,82 @@
 import { TypographyVariantsOptions } from '@mui/material';
 
+export const bodyFont = [
+  '"Plus Jakarta Sans"',
+  'system-ui',
+  '-apple-system',
+  'sans-serif',
+  '"Apple Color Emoji"',
+  '"Segoe UI Emoji"',
+].join(',');
+
+export const displayFont = ['Fraunces', 'Georgia', 'serif'].join(',');
+
 export const fontFamily: TypographyVariantsOptions = {
-  fontFamily: [
-    "'Draft B', sans-serif",
-    'Roboto',
-    'sans-serif',
-    '"Apple Color Emoji"',
-    '"Segoe UI Emoji"',
-    '"Segoe UI Symbol"',
-  ].join(','),
+  fontFamily: bodyFont,
 };
 
 export const getTypography = (): TypographyVariantsOptions => ({
-  body1: {
-    fontSize: '17px',
-    lineHeight: '19px',
-    letterSpacing: 0,
-  },
-  body2: {
-    fontSize: '14px',
-    lineHeight: '25px',
-    letterSpacing: 0,
-  },
-  overline: {
-    fontSize: '12px',
-    lineHeight: '15px',
-    fontWeight: 600,
-  },
-  caption: {
-    fontWeight: 400,
-    fontSize: '12px',
-    lineHeight: '14px',
-    letterSpacing: 0.12,
-  },
-  subtitle1: {
-    fontSize: '16px',
-    lineHeight: '24px',
-    fontWeight: 600,
-  },
-  subtitle2: {
-    fontSize: '14px',
-    lineHeight: '17px',
-    fontWeight: 400,
-  },
-  button: {
-    fontSize: '16px',
-    lineHeight: '18.75px',
-    fontWeight: 700,
-  },
-  h6: {
-    fontWeight: 400,
-    fontSize: '12px',
-    lineHeight: '16.41px',
-  },
-  h5: {
-    fontSize: '21px',
-    lineHeight: '23.44px',
-    fontWeight: 700,
-  },
-  h4: {
-    fontSize: '21px',
-    lineHeight: 'normal',
-    fontWeight: 700,
-  },
-  h3: {
-    fontSize: '28px',
-    lineHeight: '34px',
-    fontWeight: 600,
+  h1: {
+    fontFamily: displayFont,
+    fontWeight: 350,
+    fontSize: 'clamp(3rem, 9.5vw, 8rem)',
+    lineHeight: 0.95,
+    letterSpacing: '-0.02em',
+    fontVariationSettings: '"opsz" 144',
   },
   h2: {
-    fontSize: '32px',
-    lineHeight: '38px',
-    fontWeight: 600,
+    fontFamily: displayFont,
+    fontWeight: 350,
+    fontSize: 'clamp(2.25rem, 5.5vw, 4.5rem)',
+    lineHeight: 1.02,
+    letterSpacing: '-0.01em',
+    fontVariationSettings: '"opsz" 144',
   },
-  h1: {
-    fontSize: '40px',
-    lineHeight: '47px',
+  h3: {
     fontWeight: 700,
+    fontSize: 'clamp(1.25rem, 2vw, 1.6rem)',
+    lineHeight: 1.25,
+    letterSpacing: '-0.01em',
+  },
+  h4: {
+    fontFamily: displayFont,
+    fontWeight: 350,
+    fontSize: 'clamp(1.5rem, 2.8vw, 2.25rem)',
+    lineHeight: 1.25,
+    letterSpacing: '-0.005em',
+  },
+  h5: {
+    fontWeight: 700,
+    fontSize: '1.125rem',
+    lineHeight: 1.4,
+  },
+  h6: {
+    fontWeight: 600,
+    fontSize: '1rem',
+    lineHeight: 1.4,
+  },
+  body1: {
+    fontSize: '1.0625rem',
+    lineHeight: 1.7,
+  },
+  body2: {
+    fontSize: '0.9375rem',
+    lineHeight: 1.65,
+  },
+  overline: {
+    fontSize: '0.75rem',
+    lineHeight: 1.5,
+    fontWeight: 700,
+    letterSpacing: '0.18em',
+  },
+  caption: {
+    fontSize: '0.8125rem',
+    lineHeight: 1.5,
+  },
+  button: {
+    fontWeight: 700,
+    fontSize: '0.95rem',
+    textTransform: 'none',
+    letterSpacing: 0,
   },
 });

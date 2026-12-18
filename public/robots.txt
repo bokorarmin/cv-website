@@ -1,6 +1,4 @@
-# Allow all crawlers to index everything
 User-agent: *
-Disallow:
+Allow: /
 
-# Specify sitemap location
 Sitemap: https://bokorarmin.com/sitemap.xml
