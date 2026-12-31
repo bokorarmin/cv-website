@@ -1,47 +1,36 @@
 {
-  "name": "cv-webstite",
+  "name": "cv-website",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
+  "packageManager": "pnpm@10.6.2",
   "scripts": {
-    "dev": "vite --port 3000",
-    "build": "tsc -b && vite-react-ssg build",
-    "lint": "eslint . --config eslint.config.js",
-    "preview": "vite preview",
-    "i18n": "i18next 'src/**/*.{ts,tsx}'"
+    "dev": "next dev --port 3000",
+    "build": "next build",
+    "preview": "npx --yes serve dist -l 3000",
+    "typecheck": "next typegen && tsc --noEmit",
+    "lint": "eslint . --config eslint.config.js"
   },
   "dependencies": {
-    "@emotion/react": "^11.14.0",
-    "@emotion/styled": "^11.14.0",
-    "@mui/icons-material": "^7.2.0",
-    "@mui/material": "^7.0.2",
-    "@mui/styled-engine-sc": "^7.0.2",
     "@react-pdf/renderer": "^4.9.2",
+    "next": "^16.5.3",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.22.0",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "eslint": "^9.25.1",
     "eslint-config-prettier": "^10.1.2",
     "eslint-plugin-import": "^2.31.0",
     "eslint-plugin-prettier": "^5.2.6",
     "eslint-plugin-react": "^7.37.5",
-    "i18next": "^23.15.1",
-    "i18next-http-backend": "^2.6.1",
-    "i18next-resources-to-backend": "^1.2.1",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0",
-    "react-i18next": "^15.0.2",
-    "styled-components": "^6.1.17"
-  },
-  "devDependencies": {
-    "@eslint/js": "^9.22.0",
-    "@types/react": "^19.0.10",
-    "@types/react-dom": "^19.0.4",
-    "@vitejs/plugin-react-swc": "^3.8.0",
-    "eslint": "^9.25.1",
     "eslint-plugin-react-hooks": "^5.2.0",
-    "eslint-plugin-react-refresh": "^0.4.19",
     "globals": "^16.0.0",
-    "i18next-parser": "^9.0.2",
+    "prettier": "^3.5.0",
     "typescript": "~5.7.2",
-    "typescript-eslint": "^8.26.1",
-    "vite": "^6.3.1",
-    "vite-react-ssg": "^0.8.9"
+    "typescript-eslint": "^8.26.1"
   }
 }
