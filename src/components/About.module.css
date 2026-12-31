@@ -1,0 +1,57 @@
+.text {
+  display: grid;
+  gap: 28px;
+  margin-top: 40px;
+}
+
+.lead {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.6vw, 2.1rem);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+  color: var(--accent);
+}
+
+.rest {
+  max-width: 62ch;
+  color: var(--muted);
+}
+
+.traits {
+  display: grid;
+  gap: 16px;
+  margin-top: 56px;
+}
+
+.traits li {
+  padding: 28px;
+  border-radius: var(--radius);
+  background: var(--tile);
+  color: var(--ink);
+}
+
+.traits svg {
+  display: block;
+  height: 104px;
+  margin-bottom: 32px;
+}
+
+.traits h3 {
+  font-size: 1.6rem;
+}
+
+.traits p {
+  margin-top: 8px;
+}
+
+@media (min-width: 900px) {
+  .text {
+    grid-template-columns: 1.1fr 1fr;
+    gap: 64px;
+  }
+
+  .traits {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
