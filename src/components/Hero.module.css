@@ -55,11 +55,9 @@
   padding-inline: var(--step);
 }
 
-/* Each piece leans to one side and drops into place once, on load */
+/* Each piece leans to one side */
 .drop {
   transform: translateX(calc(var(--x) * var(--step)));
-  animation: drop 0.7s cubic-bezier(0.3, 0.9, 0.4, 1.12) backwards;
-  animation-delay: calc(var(--i) * 90ms);
 }
 
 @keyframes drop {
@@ -144,6 +142,13 @@
 }
 
 @media (min-width: 900px) {
+  /* Drops into place once, on load. Not on small screens, where the stack is
+     below the text and would fall across it. */
+  .drop {
+    animation: drop 0.7s cubic-bezier(0.3, 0.9, 0.4, 1.12) backwards;
+    animation-delay: calc(var(--i) * 90ms);
+  }
+
   .grid {
     grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
     align-items: end;
