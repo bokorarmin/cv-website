@@ -1,8 +1,12 @@
 {
+  "meta": {
+    "title": "Bokor Ármin – Développeur full-stack à Budapest",
+    "description": "Bokor Ármin est développeur full-stack à Budapest : applications web et mobiles avec TypeScript, React et NestJS, CI/CD et infrastructure redondante. CV à télécharger.",
+    "jobTitle": "Développeur full-stack"
+  },
   "footer": {
-    "copyright": "© 2025 Bokor Ármin. Tous droits réservés.",
+    "copyright": "© {{year}} Bokor Ármin. Tous droits réservés.",
     "downloadCV": "Télécharger le CV",
-    "name": "Bokor Ármin",
     "socials": {
       "email": "Email",
       "github": "GitHub",
@@ -21,11 +25,11 @@
         "skills": "Compétences"
       }
     },
-    "theme": "Thème",
-    "themeLight": "Clair",
-    "themeDark": "Sombre",
     "menu": "Menu",
-    "close": "Fermer"
+    "close": "Fermer",
+    "skipToContent": "Aller au contenu",
+    "language": "Langue",
+    "toggleTheme": "Basculer entre clair et sombre"
   },
   "landing": {
     "experience": {
@@ -66,12 +70,10 @@
         "resp2": "Apprentissage du travail d’équipe au sein d’un groupe de développement",
         "resp3": "Participation à des revues de code et à du pair programming"
       },
-      "label": "Parcours",
       "subtitle": "Où j’ai travaillé et ce que j’y ai livré. Tous les détails figurent dans le CV à télécharger.",
       "title": "Expérience professionnelle"
     },
     "skills": {
-      "label": "Compétences",
       "title": "Stack technique",
       "subtitle": "Les langages, frameworks et outils que j’utilise au quotidien, avec mes points forts mis en avant.",
       "core": "Stack principale",
@@ -106,31 +108,36 @@
     },
     "profile": {
       "aboutMe": "Je suis un développeur full-stack de {{age}} ans qui mène les produits du premier schéma d’architecture jusqu’à leur mise en ligne sur le web et en application mobile native. Je mets aussi en place les pipelines CI/CD et l’infrastructure qui les font tourner. J’ai dirigé d’importantes migrations de données, lancé des plateformes publiques et intégré l’IA dans des systèmes existants. Je travaille aussi aisément avec des développeurs qu’avec des collègues non techniques, et ce qui compte le plus pour moi, c’est de construire des outils qui aident vraiment leurs utilisateurs.",
-      "alt": "profile_img",
-      "label": "Profil",
+      "alt": "Portrait de Bokor Ármin",
       "title": "À propos de moi",
       "traits": {
-        "endToEnd": "Livraison de bout en bout",
-        "webMobile": "Web et mobile",
-        "devops": "DevOps et CI/CD"
+        "endToEnd": {
+          "title": "Livraison de bout en bout",
+          "text": "Du premier schéma d’architecture au produit en ligne."
+        },
+        "webMobile": {
+          "title": "Web et mobile",
+          "text": "React sur le web, applications iOS et Android natives avec Capacitor."
+        },
+        "devops": {
+          "title": "DevOps et CI/CD",
+          "text": "Chaque modification est compilée, testée et livrée automatiquement."
+        }
       }
     },
     "hero": {
       "greeting": "Bonjour, je suis",
       "intro": "Développeur full-stack à Budapest. Je conçois des applications web et mobiles de bout en bout, ainsi que le CI/CD et l’infrastructure qui les font tourner. Cette page est mon CV : où j’ai travaillé, ce que j’ai livré et comment me joindre.",
       "ctaContact": "Me contacter",
-      "stats": {
-        "companies": "Entreprises",
-        "technologies": "Technologies utilisées"
-      },
-      "currently": "Actuellement",
-      "previously": "Auparavant"
+      "stackLabel": "Ma stack, couche par couche"
     },
     "contact": {
-      "label": "Contact",
       "title": "Vous cherchez un",
       "titleAccent": "développeur ?",
-      "subtitle": "Vous recrutez ou avez un projet en tête ? Écrivez-moi ou appelez-moi. Mon CV complet est à télécharger ci-dessous."
+      "subtitle": "Vous recrutez ou avez un projet en tête ? Écrivez-moi ou appelez-moi. Mon CV complet est à télécharger ci-dessous.",
+      "copy": "Copier l’e-mail",
+      "copied": "Copié !",
+      "error": "Le PDF n’a pas pu être créé. Veuillez réessayer."
     }
   }
 }

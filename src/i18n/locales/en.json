@@ -1,8 +1,12 @@
 {
+  "meta": {
+    "title": "Bokor Ármin – Full-Stack Developer in Budapest",
+    "description": "Bokor Ármin (Armin Bokor) is a full-stack developer in Budapest building web and mobile apps with TypeScript, React and NestJS, plus DevOps: CI/CD and redundant infrastructure. Download the CV.",
+    "jobTitle": "Full-Stack Developer"
+  },
   "footer": {
-    "copyright": "© 2025 Bokor Ármin. All rights reserved.",
+    "copyright": "© {{year}} Bokor Ármin. All rights reserved.",
     "downloadCV": "Download CV",
-    "name": "Bokor Ármin",
     "socials": {
       "email": "Email",
       "github": "GitHub",
@@ -21,11 +25,11 @@
         "skills": "Skills"
       }
     },
-    "theme": "Theme",
-    "themeLight": "Light",
-    "themeDark": "Dark",
     "menu": "Menu",
-    "close": "Close"
+    "close": "Close",
+    "skipToContent": "Skip to content",
+    "language": "Language",
+    "toggleTheme": "Switch between light and dark"
   },
   "landing": {
     "experience": {
@@ -55,23 +59,21 @@
         "position": "Full Stack Developer",
         "resp1": "Built responsive web applications from scratch",
         "resp2": "Collaborated with clients to understand their needs and deliver tailored solutions",
-        "resp3": "Deplozyed and maintained applications on cloud platforms"
+        "resp3": "Deployed and maintained applications on cloud platforms"
       },
       "exp3": {
         "company": "Codecool Kft.",
         "description": "Started my journey as a developer with a full stack development course.",
         "period": "2023 - 2024",
         "position": "Junior Full Stack Developer",
-        "resp1": "Learned full stack and web developement fundamentals",
+        "resp1": "Learned full stack and web development fundamentals",
         "resp2": "Learned how to work together as part of a development team",
         "resp3": "Participated in code reviews and pair programming"
       },
-      "label": "Career",
       "subtitle": "Where I've worked and what I delivered there. The downloadable CV has the full details.",
       "title": "Work experience"
     },
     "skills": {
-      "label": "Skills",
       "title": "Tech stack",
       "subtitle": "The languages, frameworks and tools I work with every day, with my strongest ones highlighted.",
       "core": "Main stack",
@@ -106,31 +108,36 @@
     },
     "profile": {
       "aboutMe": "I'm a {{age}}-year-old full-stack developer who takes products from the first architecture sketch all the way to web and native mobile releases. I also set up the CI/CD pipelines and infrastructure that keep them running. I've led large data migrations, launched public-facing platforms and integrated AI into existing systems. I work just as comfortably with developers as with non-technical colleagues, and I care most about building things that genuinely help the people who use them.",
-      "alt": "profile_img",
-      "label": "Profile",
+      "alt": "Portrait of Bokor Ármin",
       "title": "About me",
       "traits": {
-        "endToEnd": "End-to-end delivery",
-        "webMobile": "Web & mobile",
-        "devops": "DevOps & CI/CD"
+        "endToEnd": {
+          "title": "End-to-end delivery",
+          "text": "From the first architecture sketch to a live product."
+        },
+        "webMobile": {
+          "title": "Web & mobile",
+          "text": "React on the web, native iOS and Android apps with Capacitor."
+        },
+        "devops": {
+          "title": "DevOps & CI/CD",
+          "text": "Every change built, tested and shipped automatically."
+        }
       }
     },
     "hero": {
       "greeting": "Hi, I'm",
       "intro": "Full-stack developer in Budapest. I build web and mobile apps end to end, along with the CI/CD and infrastructure behind them. This page is my CV: where I've worked, what I've delivered, and how to reach me.",
       "ctaContact": "Get in touch",
-      "stats": {
-        "companies": "Companies",
-        "technologies": "Technologies used"
-      },
-      "currently": "Currently",
-      "previously": "Previously"
+      "stackLabel": "My stack, layer by layer"
     },
     "contact": {
-      "label": "Contact",
       "title": "Looking for a",
       "titleAccent": "developer?",
-      "subtitle": "Hiring, or have a project in mind? Email or call me. My full CV is ready to download below."
+      "subtitle": "Hiring, or have a project in mind? Email or call me. My full CV is ready to download below.",
+      "copy": "Copy email",
+      "copied": "Copied!",
+      "error": "The PDF could not be created. Please try again."
     }
   }
 }

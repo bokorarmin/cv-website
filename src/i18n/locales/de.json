@@ -1,8 +1,12 @@
 {
+  "meta": {
+    "title": "Bokor Ármin – Full-Stack-Entwickler in Budapest",
+    "description": "Bokor Ármin ist Full-Stack-Entwickler in Budapest: Web- und Mobile-Apps mit TypeScript, React und NestJS, dazu CI/CD und redundante Infrastruktur. Lebenslauf zum Herunterladen.",
+    "jobTitle": "Full-Stack-Entwickler"
+  },
   "footer": {
-    "copyright": "© 2025 Bokor Ármin. Alle Rechte vorbehalten.",
+    "copyright": "© {{year}} Bokor Ármin. Alle Rechte vorbehalten.",
     "downloadCV": "Lebenslauf herunterladen",
-    "name": "Bokor Ármin",
     "socials": {
       "email": "E-Mail",
       "github": "GitHub",
@@ -21,11 +25,11 @@
         "skills": "Skills"
       }
     },
-    "theme": "Design",
-    "themeLight": "Hell",
-    "themeDark": "Dunkel",
     "menu": "Menü",
-    "close": "Schließen"
+    "close": "Schließen",
+    "skipToContent": "Zum Inhalt springen",
+    "language": "Sprache",
+    "toggleTheme": "Zwischen hell und dunkel wechseln"
   },
   "landing": {
     "experience": {
@@ -66,12 +70,10 @@
         "resp2": "Erlernen effektiver Teamarbeit in einem Entwicklerteam",
         "resp3": "Teilnahme an Code-Reviews und Pair-Programming"
       },
-      "label": "Werdegang",
       "subtitle": "Wo ich gearbeitet habe und was ich dort umgesetzt habe. Alle Details stehen im Lebenslauf zum Herunterladen.",
       "title": "Berufserfahrung"
     },
     "skills": {
-      "label": "Skills",
       "title": "Tech-Stack",
       "subtitle": "Die Sprachen, Frameworks und Tools, mit denen ich täglich arbeite. Meine stärksten sind hervorgehoben.",
       "core": "Haupt-Stack",
@@ -106,31 +108,36 @@
     },
     "profile": {
       "aboutMe": "Ich bin ein {{age}}-jähriger Full-Stack-Entwickler und begleite Produkte von der ersten Architekturskizze bis zum Release im Web und als native Mobile-App. Auch die CI/CD-Pipelines und die Infrastruktur, die sie am Laufen halten, richte ich selbst ein. Ich habe große Datenmigrationen geleitet, öffentliche Plattformen gestartet und KI in bestehende Systeme integriert. Mit Entwicklern arbeite ich genauso gern zusammen wie mit nicht-technischen Kollegen, und am wichtigsten ist mir, Dinge zu bauen, die den Menschen, die sie nutzen, wirklich helfen.",
-      "alt": "profile_img",
-      "label": "Profil",
+      "alt": "Porträt von Bokor Ármin",
       "title": "Über mich",
       "traits": {
-        "endToEnd": "Alles aus einer Hand",
-        "webMobile": "Web & Mobile",
-        "devops": "DevOps & CI/CD"
+        "endToEnd": {
+          "title": "Alles aus einer Hand",
+          "text": "Von der ersten Architekturskizze bis zum fertigen Produkt."
+        },
+        "webMobile": {
+          "title": "Web & Mobile",
+          "text": "React im Web, native iOS- und Android-Apps mit Capacitor."
+        },
+        "devops": {
+          "title": "DevOps & CI/CD",
+          "text": "Jede Änderung wird automatisch gebaut, getestet und ausgeliefert."
+        }
       }
     },
     "hero": {
       "greeting": "Hallo, ich bin",
       "intro": "Full-Stack-Entwickler in Budapest. Ich baue Web- und Mobile-Apps von Anfang bis Ende, samt CI/CD und der Infrastruktur dahinter. Diese Seite ist mein Lebenslauf: wo ich gearbeitet habe, was ich umgesetzt habe und wie du mich erreichst.",
       "ctaContact": "Kontakt aufnehmen",
-      "stats": {
-        "companies": "Unternehmen",
-        "technologies": "Technologien"
-      },
-      "currently": "Aktuell",
-      "previously": "Zuvor"
+      "stackLabel": "Mein Stack, Schicht für Schicht"
     },
     "contact": {
-      "label": "Kontakt",
       "title": "Suchst du einen",
       "titleAccent": "Entwickler?",
-      "subtitle": "Du stellst ein oder planst ein Projekt? Schreib mir oder ruf an. Meinen vollständigen Lebenslauf kannst du unten herunterladen."
+      "subtitle": "Du stellst ein oder planst ein Projekt? Schreib mir oder ruf an. Meinen vollständigen Lebenslauf kannst du unten herunterladen.",
+      "copy": "E-Mail kopieren",
+      "copied": "Kopiert!",
+      "error": "Das PDF konnte nicht erstellt werden. Bitte versuche es erneut."
     }
   }
 }

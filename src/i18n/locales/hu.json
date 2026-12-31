@@ -1,8 +1,12 @@
 {
+  "meta": {
+    "title": "Bokor Ármin – Full-stack fejlesztő, Budapest",
+    "description": "Bokor Ármin budapesti full-stack fejlesztő. Web- és mobilalkalmazások TypeScript, React és NestJS alapon, CI/CD-vel és redundáns infrastruktúrával. Töltsd le az önéletrajzot.",
+    "jobTitle": "Full-stack fejlesztő"
+  },
   "footer": {
-    "copyright": "© 2025 Bokor Ármin. Minden jog fenntartva.",
+    "copyright": "© {{year}} Bokor Ármin. Minden jog fenntartva.",
     "downloadCV": "Önéletrajz letöltése",
-    "name": "Bokor Ármin",
     "socials": {
       "email": "E-mail",
       "github": "GitHub",
@@ -21,11 +25,11 @@
         "skills": "Készségek"
       }
     },
-    "theme": "Téma",
-    "themeLight": "Világos",
-    "themeDark": "Sötét",
     "menu": "Menü",
-    "close": "Bezárás"
+    "close": "Bezárás",
+    "skipToContent": "Ugrás a tartalomra",
+    "language": "Nyelv",
+    "toggleTheme": "Váltás világos és sötét téma között"
   },
   "landing": {
     "experience": {
@@ -66,12 +70,10 @@
         "resp2": "Hatékony csapatmunka és együttműködés gyakorlása",
         "resp3": "Részvétel kódfelülvizsgálatokon és páros programozásban"
       },
-      "label": "Karrier",
       "subtitle": "Hol dolgoztam, és mit szállítottam le ott. A letölthető önéletrajzban minden részlet megtalálható.",
       "title": "Munkatapasztalat"
     },
     "skills": {
-      "label": "Készségek",
       "title": "Technológiák",
       "subtitle": "A nyelvek, keretrendszerek és eszközök, amelyekkel nap mint nap dolgozom. A legerősebbek kiemelve.",
       "core": "Fő stack",
@@ -106,31 +108,36 @@
     },
     "profile": {
       "aboutMe": "{{age}} éves full-stack fejlesztő vagyok, aki az első architektúra-vázlattól egészen a webes és natív mobilos kiadásig viszi végig a termékeket. A futtatásukhoz szükséges CI/CD-folyamatokat és infrastruktúrát is én állítom fel. Vezettem nagy adatmigrációt, indítottam publikus platformokat, és integráltam AI-t meglévő rendszerekbe. Ugyanolyan jól együttműködöm fejlesztőkkel, mint nem technikai kollégákkal, és az a legfontosabb számomra, hogy olyat építsek, ami valóban segít a felhasználóknak.",
-      "alt": "profile_img",
-      "label": "Profil",
+      "alt": "Bokor Ármin portréja",
       "title": "Rólam",
       "traits": {
-        "endToEnd": "Teljes fejlesztési ciklus",
-        "webMobile": "Web és mobil",
-        "devops": "DevOps és CI/CD"
+        "endToEnd": {
+          "title": "Teljes fejlesztési ciklus",
+          "text": "Az első architektúra-vázlattól az éles termékig."
+        },
+        "webMobile": {
+          "title": "Web és mobil",
+          "text": "React a weben, natív iOS- és Android-appok Capacitorral."
+        },
+        "devops": {
+          "title": "DevOps és CI/CD",
+          "text": "Minden változtatás automatikusan buildelődik, tesztelődik és élesedik."
+        }
       }
     },
     "hero": {
       "greeting": "Szia, én vagyok",
       "intro": "Full-stack fejlesztő vagyok Budapesten. Web- és mobilalkalmazásokat építek az elejétől a végéig, a mögöttük futó CI/CD-vel és infrastruktúrával együtt. Ez az oldal az önéletrajzom: hol dolgoztam, mit szállítottam le, és hogyan érsz el.",
       "ctaContact": "Írj nekem",
-      "stats": {
-        "companies": "Cég",
-        "technologies": "Használt technológia"
-      },
-      "currently": "Jelenleg",
-      "previously": "Korábban"
+      "stackLabel": "A stackem rétegről rétegre"
     },
     "contact": {
-      "label": "Kapcsolat",
       "title": "Fejlesztőt",
       "titleAccent": "keresel?",
-      "subtitle": "Csapatot bővítesz, vagy van egy projekted? Írj e-mailt vagy hívj fel. A teljes önéletrajzom lent letölthető."
+      "subtitle": "Csapatot bővítesz, vagy van egy projekted? Írj e-mailt vagy hívj fel. A teljes önéletrajzom lent letölthető.",
+      "copy": "E-mail-cím másolása",
+      "copied": "Másolva!",
+      "error": "A PDF nem készült el. Próbáld újra."
     }
   }
 }
