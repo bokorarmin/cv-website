@@ -2,8 +2,6 @@
 
 import { useCallback, useState } from 'react';
 
-import { currentTheme } from '../lib/theme';
-
 import { downloadCv } from './downloadCv';
 
 export const useDownloadCv = () => {
@@ -15,7 +13,7 @@ export const useDownloadCv = () => {
     setGenerating(true);
     setFailed(false);
     try {
-      await downloadCv(currentTheme());
+      await downloadCv();
     } catch (error) {
       console.error('Could not generate the CV', error);
       setFailed(true);
