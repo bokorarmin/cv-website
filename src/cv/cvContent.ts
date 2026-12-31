@@ -1,10 +1,10 @@
-import { BIRTH_DATE, yearsSince } from '../app/data/profile';
+import { BIRTH_DATE, yearsSince } from '../data/profile';
 import {
   EDUCATION,
   levelLabel,
   SKILL_GROUPS,
   SPOKEN_LANGUAGES,
-} from '../app/data/skills';
+} from '../data/skills';
 
 export interface CvJob {
   role: string;

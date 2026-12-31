@@ -8,41 +8,52 @@ import {
   Text,
   View,
 } from '@react-pdf/renderer';
-import type { ReactNode } from 'react';
 
-import { CvContent } from './cvContent';
+import type { SkillGroupId } from '../data/skills';
+
+import type { CvContent } from './cvContent';
 
 export interface CvColors {
-  /** Page background: white in light mode, the site's black in dark mode. */
   page: string;
-  /** Name band at the top of page 1 and the text on it. */
   headerBg: string;
-  onHeader: string;
-  /** The italic last name in the band. */
-  nameAccent: string;
-  primary: string;
+  /** Background of the job, education and language rows. */
+  card: string;
+  /** Lead text and company names. */
   accent: string;
-  /** Company names; must stay readable on the page background. */
-  companyText: string;
   text: string;
   textMuted: string;
-  divider: string;
 }
+
+/** The website's block colors. They always carry ink text, in both themes. */
+const INK = '#10143A';
+const YELLOW = '#FFC93C';
+const CORAL = '#FF7A5C';
+const MINT = '#45D6A2';
+const SKY = '#9CCBFF';
+const PINK = '#FFA9D2';
+
+const STRIP = [YELLOW, CORAL, MINT, SKY, PINK];
+const JOB_COLORS = [YELLOW, MINT, PINK, SKY];
+const SKILL_COLORS: Record<SkillGroupId, string> = {
+  programming: CORAL,
+  frameworks: YELLOW,
+  devops: SKY,
+  databases: MINT,
+  soft: PINK,
+};
+/** Sideways lean of the skill blocks, in points, as on the website. */
+const LEANS = [0, 12, 3, 15, 6];
+const MAX_LEAN = 15;
 
 let fontsRegistered = false;
 const registerFonts = (origin: string) => {
   if (fontsRegistered) return;
   fontsRegistered = true;
   Font.register({
-    family: 'Fraunces',
+    family: 'Bricolage',
     fonts: [
-      { src: `${origin}/fonts/Fraunces-Light.ttf`, fontWeight: 300 },
-      { src: `${origin}/fonts/Fraunces-Regular.ttf`, fontWeight: 400 },
-      {
-        src: `${origin}/fonts/Fraunces-Italic.ttf`,
-        fontWeight: 400,
-        fontStyle: 'italic',
-      },
+      { src: `${origin}/fonts/BricolageGrotesque-700.ttf`, fontWeight: 700 },
+      { src: `${origin}/fonts/BricolageGrotesque-800.ttf`, fontWeight: 800 },
     ],
   });
   Font.register({
@@ -59,154 +70,139 @@ const registerFonts = (origin: string) => {
 
 /*
  * Layout notes: one reading column, so text extracts in a sensible order
- * (name → contact → summary → experience → skills → education). The serif is
- * only used for the name and section titles, which contain no ligatures that
- * could garble copied text.
+ * (name → contact → summary → experience → skills → education). Skills stay
+ * comma-separated text on their blocks, which parsers read better than chips.
  */
-const LABEL_WIDTH = 92;
+const PAGE_X = 34;
 /** Top/bottom margin of every page; the header band cancels it on page 1. */
-const PAGE_Y = 30;
+const PAGE_Y = 16;
 
 const makeStyles = (c: CvColors) =>
   StyleSheet.create({
     page: {
       fontFamily: 'Jakarta',
-      fontSize: 8.3,
+      fontSize: 8.2,
       color: c.text,
       backgroundColor: c.page,
-      lineHeight: 1.4,
-      paddingTop: PAGE_Y,
-      paddingBottom: PAGE_Y,
+      lineHeight: 1.38,
+      paddingVertical: PAGE_Y,
     },
     header: {
       marginTop: -PAGE_Y,
       backgroundColor: c.headerBg,
-      color: c.onHeader,
+      color: '#FFFFFF',
       flexDirection: 'row',
-      alignItems: 'center',
-      paddingVertical: 18,
-      paddingHorizontal: 36,
-      gap: 18,
-    },
-    photoFrame: {
-      width: 78,
-      height: 78,
-      borderRadius: 39,
-      borderWidth: 2.5,
-      borderColor: c.accent,
-      overflow: 'hidden',
-    },
-    photo: { width: 73, height: 73, borderRadius: 36.5, objectFit: 'cover' },
-    name: {
-      fontFamily: 'Fraunces',
-      fontWeight: 300,
-      fontSize: 32,
-      lineHeight: 1,
-    },
-    nameLast: { fontStyle: 'italic', fontWeight: 400, color: c.nameAccent },
-    title: {
-      marginTop: 6,
-      fontSize: 10,
-      fontWeight: 600,
-      color: c.onHeader,
-    },
-    headerContact: {
-      marginLeft: 'auto',
       alignItems: 'flex-end',
-      fontSize: 8,
+      paddingTop: 14,
+      paddingHorizontal: PAGE_X,
+      gap: 24,
     },
-    headerContactRow: {
-      color: c.onHeader,
+    heading: { alignSelf: 'center', paddingBottom: 14 },
+    name: {
+      fontFamily: 'Bricolage',
+      fontWeight: 800,
+      fontSize: 40,
+      lineHeight: 1.1,
+      letterSpacing: -1.6,
+    },
+    nameLast: { color: YELLOW },
+    title: { marginTop: 2, fontSize: 11, fontWeight: 600 },
+    contact: {
+      marginLeft: 'auto',
+      alignSelf: 'center',
+      alignItems: 'flex-end',
+      paddingBottom: 14,
+    },
+    contactRow: {
+      color: '#FFFFFF',
       textDecoration: 'none',
-      marginBottom: 2.2,
+      marginBottom: 2,
     },
-    accentBar: { height: 3, backgroundColor: c.accent },
-    body: { paddingHorizontal: 36, paddingTop: 12 },
-    section: {
+    // Stands on the strip of blocks, like the photo on the website's stack
+    photoFrame: {
+      width: 88,
+      height: 88,
+      paddingTop: 3,
+      paddingHorizontal: 3,
+      backgroundColor: '#FFFFFF',
+      borderTopLeftRadius: 14,
+      borderTopRightRadius: 14,
+    },
+    photo: {
+      width: 82,
+      height: 85,
+      objectFit: 'cover',
+      borderTopLeftRadius: 11,
+      borderTopRightRadius: 11,
+    },
+    strip: { flexDirection: 'row', height: 7 },
+    stripBlock: { flex: 1 },
+    body: { paddingHorizontal: PAGE_X, paddingTop: 12 },
+    summary: { fontSize: 8.4, fontWeight: 600, color: c.accent },
+    sectionTitle: {
+      fontFamily: 'Bricolage',
+      fontWeight: 800,
+      fontSize: 16,
+      lineHeight: 1.2,
+      letterSpacing: -0.4,
+      marginTop: 8,
+      marginBottom: 4,
+    },
+    card: {
       flexDirection: 'row',
-      paddingVertical: 10,
-      borderBottomWidth: 0.75,
-      borderBottomColor: c.divider,
+      marginBottom: 4,
+      borderRadius: 8,
+      backgroundColor: c.card,
     },
-    sectionLast: { borderBottomWidth: 0 },
-    sectionLabel: {
-      width: LABEL_WIDTH,
-      paddingRight: 12,
-      fontFamily: 'Fraunces',
-      fontStyle: 'italic',
-      fontSize: 12.5,
-      lineHeight: 1.15,
-      color: c.primary,
+    cardEdge: {
+      width: 7,
+      borderTopLeftRadius: 8,
+      borderBottomLeftRadius: 8,
     },
-    sectionBody: { flex: 1 },
-    muted: { color: c.textMuted },
-    job: { marginBottom: 8 },
-    jobLast: { marginBottom: 0 },
-    jobHead: {
+    cardBody: { flex: 1, paddingVertical: 6, paddingHorizontal: 11 },
+    cardHead: {
       flexDirection: 'row',
       justifyContent: 'space-between',
       alignItems: 'baseline',
     },
-    role: { fontSize: 10.5, fontWeight: 700, color: c.text },
-    period: {
-      fontSize: 7.8,
-      fontWeight: 600,
-      color: c.textMuted,
+    role: {
+      fontFamily: 'Bricolage',
+      fontWeight: 700,
+      fontSize: 11.5,
+      lineHeight: 1.25,
+      letterSpacing: -0.2,
     },
-    company: {
-      fontWeight: 600,
-      color: c.companyText,
-      marginTop: 0.5,
-      marginBottom: 2.5,
-    },
+    period: { fontSize: 7.8, fontWeight: 600, color: c.textMuted },
+    company: { fontWeight: 700, color: c.accent, marginBottom: 2 },
     companyMeta: { fontWeight: 400, color: c.textMuted },
-    bulletRow: { flexDirection: 'row', marginBottom: 1.8 },
+    muted: { color: c.textMuted },
+    bulletRow: { flexDirection: 'row', marginTop: 1.6 },
     bullet: {
-      width: 3.5,
-      height: 3.5,
-      borderRadius: 1.75,
-      backgroundColor: c.accent,
-      marginTop: 4.3,
+      width: 4,
+      height: 4,
+      borderRadius: 1.2,
+      marginTop: 3.8,
       marginRight: 7,
+      backgroundColor: c.accent,
     },
     bulletText: { flex: 1 },
-    tech: { marginTop: 2, fontSize: 7.8, color: c.textMuted },
-    techLabel: { fontWeight: 700, color: c.primary },
-    skillRow: { flexDirection: 'row', marginBottom: 2.5 },
-    skillLabel: {
-      width: 70,
-      fontWeight: 700,
-      color: c.primary,
+    tech: { marginTop: 3, fontSize: 7.8, color: c.textMuted },
+    techLabel: { fontWeight: 700, color: c.text },
+    // Label and skills are one line of text, so extraction keeps them together
+    block: {
+      marginBottom: 2,
+      paddingVertical: 4,
+      paddingHorizontal: 11,
+      borderRadius: 7,
+      color: INK,
     },
-    skillItems: { flex: 1, color: c.textMuted },
-    skillCore: { fontWeight: 600, color: c.text },
+    blockLabel: {
+      fontFamily: 'Bricolage',
+      fontWeight: 700,
+      fontSize: 10,
+    },
+    core: { fontWeight: 700 },
   });
-
-type Styles = ReturnType<typeof makeStyles>;
-
-const Section = ({
-  label,
-  styles,
-  last,
-  breakable,
-  children,
-}: {
-  label: string;
-  styles: Styles;
-  last?: boolean;
-  /** Long sections may continue on the next page; short ones move whole. */
-  breakable?: boolean;
-  children: ReactNode;
-}) => (
-  <View
-    style={[styles.section, last ? styles.sectionLast : {}]}
-    wrap={Boolean(breakable)}
-    minPresenceAhead={breakable ? 90 : undefined}
-  >
-    <Text style={styles.sectionLabel}>{label}</Text>
-    <View style={styles.sectionBody}>{children}</View>
-  </View>
-);
 
 interface CvDocumentProps {
   content: CvContent;
@@ -231,52 +227,59 @@ export const CvDocument = ({ content, colors, origin }: CvDocumentProps) => {
     >
       <Page size="A4" style={styles.page}>
         <View style={styles.header}>
-          <View style={styles.photoFrame}>
-            <Image src={`${origin}/profile.jpg`} style={styles.photo} />
-          </View>
-          <View>
+          <View style={styles.heading}>
             <Text style={styles.name}>
               {content.name.first}{' '}
               <Text style={styles.nameLast}>{content.name.last}</Text>
             </Text>
             <Text style={styles.title}>{content.title}</Text>
           </View>
-          <View style={styles.headerContact}>
+          <View style={styles.contact}>
             {content.contact.map((item) =>
               item.href ? (
                 <Link
                   key={item.label}
                   src={item.href}
-                  style={styles.headerContactRow}
+                  style={styles.contactRow}
                 >
                   {item.label}
                 </Link>
               ) : (
-                <Text key={item.label} style={styles.headerContactRow}>
+                <Text key={item.label} style={styles.contactRow}>
                   {item.label}
                 </Text>
               )
             )}
           </View>
+          <View style={styles.photoFrame}>
+            <Image src={`${origin}/profile.jpg`} style={styles.photo} />
+          </View>
         </View>
-        <View style={styles.accentBar} />
+        <View style={styles.strip}>
+          {STRIP.map((color) => (
+            <View
+              key={color}
+              style={[styles.stripBlock, { backgroundColor: color }]}
+            />
+          ))}
+        </View>
 
         <View style={styles.body}>
-          <Section label="Summary" styles={styles}>
-            <Text>{content.summary}</Text>
-          </Section>
+          <Text style={styles.summary}>{content.summary}</Text>
 
-          <Section label="Experience" styles={styles} breakable>
-            {content.jobs.map((job, i) => (
+          <Text style={styles.sectionTitle} minPresenceAhead={90}>
+            Work experience
+          </Text>
+          {content.jobs.map((job, i) => (
+            <View key={job.company} style={styles.card} wrap={false}>
               <View
-                key={job.company}
                 style={[
-                  styles.job,
-                  i === content.jobs.length - 1 ? styles.jobLast : {},
+                  styles.cardEdge,
+                  { backgroundColor: JOB_COLORS[i % JOB_COLORS.length] },
                 ]}
-                wrap={false}
-              >
-                <View style={styles.jobHead}>
+              />
+              <View style={styles.cardBody}>
+                <View style={styles.cardHead}>
                   <Text style={styles.role}>{job.role}</Text>
                   <Text style={styles.period}>{job.period}</Text>
                 </View>
@@ -284,11 +287,7 @@ export const CvDocument = ({ content, colors, origin }: CvDocumentProps) => {
                   {job.company}
                   <Text style={styles.companyMeta}> | {job.location}</Text>
                 </Text>
-                {job.summary && (
-                  <Text style={[styles.muted, { marginBottom: 3 }]}>
-                    {job.summary}
-                  </Text>
-                )}
+                {job.summary && <Text style={styles.muted}>{job.summary}</Text>}
                 {job.highlights.map((line) => (
                   <View key={line} style={styles.bulletRow}>
                     <View style={styles.bullet} />
@@ -300,47 +299,64 @@ export const CvDocument = ({ content, colors, origin }: CvDocumentProps) => {
                   {job.technologies.join(', ')}
                 </Text>
               </View>
-            ))}
-          </Section>
-
-          <Section label="Skills" styles={styles}>
-            {content.skills.map((group) => (
-              <View key={group.label} style={styles.skillRow}>
-                <Text style={styles.skillLabel}>{group.label}:</Text>
-                <Text style={styles.skillItems}>
-                  {group.items.map((item, i) => (
-                    <Text key={item.name}>
-                      <Text style={item.core ? styles.skillCore : {}}>
-                        {item.name}
-                      </Text>
-                      {i < group.items.length - 1 ? ', ' : ''}
-                    </Text>
-                  ))}
-                </Text>
-              </View>
-            ))}
-            <View style={[styles.skillRow, { marginBottom: 0 }]}>
-              <Text style={styles.skillLabel}>Languages:</Text>
-              <Text style={styles.skillItems}>
-                {content.spokenLanguages
-                  .map((lang) => `${lang.name} (${lang.level})`)
-                  .join(', ')}
-              </Text>
             </View>
-          </Section>
+          ))}
 
-          <Section label="Education" styles={styles} last>
-            {content.education.map((item) => (
-              <View key={item.title} wrap={false}>
-                <View style={styles.jobHead}>
-                  <Text style={styles.role}>{item.title}</Text>
-                  <Text style={styles.period}>{item.period}</Text>
+          <View wrap={false}>
+            <Text style={styles.sectionTitle}>Skills</Text>
+            {content.skills.map((group, i) => {
+              const lean = LEANS[i % LEANS.length];
+              return (
+                <View
+                  key={group.id}
+                  style={[
+                    styles.block,
+                    {
+                      backgroundColor: SKILL_COLORS[group.id],
+                      marginLeft: lean,
+                      marginRight: MAX_LEAN - lean,
+                    },
+                  ]}
+                >
+                  <Text>
+                    <Text style={styles.blockLabel}>{group.label}:</Text>
+                    {'   '}
+                    {group.items.map((item, n) => (
+                      <Text key={item.name}>
+                        <Text style={item.core ? styles.core : {}}>
+                          {item.name}
+                        </Text>
+                        {n < group.items.length - 1 ? ', ' : ''}
+                      </Text>
+                    ))}
+                  </Text>
                 </View>
-                <Text style={styles.company}>{item.school}</Text>
-                <Text style={styles.muted}>{item.text}</Text>
+              );
+            })}
+            <Text style={{ marginTop: 4 }}>
+              <Text style={styles.techLabel}>Languages: </Text>
+              {content.spokenLanguages
+                .map((lang) => `${lang.name} (${lang.level})`)
+                .join(', ')}
+            </Text>
+          </View>
+
+          <View wrap={false}>
+            <Text style={styles.sectionTitle}>Education</Text>
+            {content.education.map((item) => (
+              <View key={item.title} style={styles.card}>
+                <View style={[styles.cardEdge, { backgroundColor: SKY }]} />
+                <View style={styles.cardBody}>
+                  <View style={styles.cardHead}>
+                    <Text style={styles.role}>{item.title}</Text>
+                    <Text style={styles.period}>{item.period}</Text>
+                  </View>
+                  <Text style={styles.company}>{item.school}</Text>
+                  <Text style={styles.muted}>{item.text}</Text>
+                </View>
               </View>
             ))}
-          </Section>
+          </View>
         </View>
       </Page>
     </Document>

@@ -1,23 +1,28 @@
-import { useTheme } from '@mui/material';
+'use client';
+
 import { useCallback, useState } from 'react';
+
+import { currentTheme } from '../lib/theme';
 
 import { downloadCv } from './downloadCv';
 
 export const useDownloadCv = () => {
-  const theme = useTheme();
   const [generating, setGenerating] = useState(false);
+  const [failed, setFailed] = useState(false);
 
   const download = useCallback(async () => {
     if (generating) return;
     setGenerating(true);
+    setFailed(false);
     try {
-      await downloadCv(theme);
+      await downloadCv(currentTheme());
     } catch (error) {
       console.error('Could not generate the CV', error);
+      setFailed(true);
     } finally {
       setGenerating(false);
     }
-  }, [generating, theme]);
+  }, [generating]);
 
-  return { download, generating };
+  return { download, generating, failed };
 };
