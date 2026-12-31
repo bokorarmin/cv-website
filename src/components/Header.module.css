@@ -1,0 +1,224 @@
+/* Same blue as the hero, so at the top of the page it is part of it */
+.header {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 50;
+  background: var(--hero-bg);
+  color: #fff;
+}
+
+.header :focus-visible {
+  outline-color: var(--yellow);
+}
+
+.bar {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 24px;
+  max-width: 1240px;
+  height: var(--bar-height);
+  margin-inline: auto;
+  padding-inline: clamp(20px, 4vw, 40px);
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+  gap: 10px;
+  min-height: 44px;
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+.nav {
+  display: flex;
+  align-self: stretch;
+  gap: clamp(20px, 2.6vw, 36px);
+}
+
+/* The current section is marked on the bottom edge of the bar */
+.nav a {
+  display: flex;
+  align-items: center;
+  border-block: 4px solid transparent;
+  font-weight: 600;
+}
+
+.nav a:hover {
+  color: var(--yellow);
+}
+
+.nav a[aria-current] {
+  border-bottom-color: var(--yellow);
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  justify-self: end;
+  gap: 8px;
+}
+
+.languages {
+  display: flex;
+}
+
+.languages a {
+  display: grid;
+  place-items: center;
+  min-width: 34px;
+  height: 44px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #cfd6ff;
+}
+
+.languages a:hover {
+  color: #fff;
+}
+
+.languages a[aria-current] {
+  color: var(--yellow);
+  font-weight: 800;
+}
+
+.cv {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 44px;
+  padding-inline: 16px;
+  border-radius: 12px;
+  background: var(--yellow);
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.cv:hover {
+  background: #ffd766;
+}
+
+.menuButton {
+  display: none;
+  align-items: center;
+  gap: 10px;
+  height: 44px;
+  padding: 0;
+  font-weight: 700;
+}
+
+.dialog {
+  width: 100%;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 12px 20px 24px;
+  border: 0;
+  overflow: hidden;
+  background: var(--hero-bg);
+  color: #fff;
+  /* Closed state: rolled up into the top bar */
+  clip-path: inset(0 0 100%);
+  transition:
+    clip-path 0.4s var(--ease),
+    overlay 0.4s allow-discrete,
+    display 0.4s allow-discrete;
+}
+
+.dialog[open] {
+  display: flex;
+  flex-direction: column;
+  clip-path: inset(0);
+}
+
+@starting-style {
+  .dialog[open] {
+    clip-path: inset(0 0 100%);
+  }
+}
+
+.close {
+  align-self: flex-end;
+  margin-right: -12px;
+}
+
+.dialogNav {
+  display: grid;
+  gap: 6px;
+  margin-block: auto;
+}
+
+/* Blocks slide in from alternating sides, one after the other */
+.dialogNav a {
+  --from: -110%;
+  padding: 18px 24px;
+  border-radius: 20px;
+  background: var(--tile);
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 9.5vw, 3rem);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+}
+
+.dialogNav a:nth-child(even) {
+  --from: 110%;
+}
+
+.dialog[open] .dialogNav a {
+  animation: slideIn 0.55s var(--ease) backwards;
+  animation-delay: calc(100ms + var(--i) * 70ms);
+}
+
+.dialog[open] .dialogControls {
+  animation: fadeIn 0.4s ease 0.45s backwards;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(var(--from));
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+}
+
+.dialogControls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.dialogControls .languages {
+  margin-left: -14px;
+}
+
+.dialogControls .languages a {
+  min-width: 48px;
+  font-size: 1rem;
+}
+
+@media (max-width: 1039px) {
+  .bar {
+    grid-template-columns: 1fr auto;
+  }
+
+  .bar > .nav,
+  .bar > .controls {
+    display: none;
+  }
+
+  .menuButton {
+    display: inline-flex;
+  }
+}

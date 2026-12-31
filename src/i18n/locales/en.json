@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "title": "Bokor Ármin – Full-Stack Developer in Budapest",
+    "description": "Bokor Ármin (Armin Bokor) is a full-stack developer in Budapest building web and mobile apps with TypeScript, React and NestJS, plus DevOps: CI/CD and redundant infrastructure. Download the CV.",
+    "jobTitle": "Full-Stack Developer"
+  },
+  "footer": {
+    "copyright": "© {{year}} Bokor Ármin. All rights reserved.",
+    "downloadCV": "Download CV",
+    "socials": {
+      "email": "Email",
+      "github": "GitHub",
+      "linkedin": "LinkedIn",
+      "phone": "Phone"
+    },
+    "tagline": "Full Stack Developer",
+    "backToTop": "Back to top"
+  },
+  "header": {
+    "navItems": {
+      "title": {
+        "experience": "Experience",
+        "footer": "Contact",
+        "profile": "Profile",
+        "skills": "Skills"
+      }
+    },
+    "menu": "Menu",
+    "close": "Close",
+    "skipToContent": "Skip to content",
+    "language": "Language",
+    "toggleTheme": "Switch between light and dark"
+  },
+  "landing": {
+    "experience": {
+      "exp0": {
+        "company": "Giggle",
+        "position": "Lead Software Developer",
+        "period": "April 2026 – Present",
+        "description": "Leading development as the company’s in-house engineer — owning the product end to end and coordinating external developers when the team scales up.",
+        "resp1": "Own the technical direction of the platform: architecture, code quality, releases and day-to-day development",
+        "resp2": "Coordinate and review the work of external developers, keeping delivery aligned with product goals",
+        "resp3": "Upgrading the infrastructure behind the entire application into a redundant setup with no single point of failure, built for reliability and scale",
+        "resp4": "Building CI/CD pipelines and containerized (Docker) deployments, so every change is built, tested and shipped automatically"
+      },
+      "exp1": {
+        "company": "Terc Kft.",
+        "description": "Modernizing the construction industry one vision at a time.",
+        "period": "2024 – May 2026",
+        "position": "Full Stack Developer",
+        "resp1": "Architected and developed scalable web applications",
+        "resp2": "Created multiple MVP and production-ready applications starting from a vision",
+        "resp3": "Worked closely with data scientists to integrate machine learning models into applications"
+      },
+      "exp2": {
+        "company": "Világszép Alapítvány",
+        "description": "Created an in house web application to streamline operations for a non-profit organization.",
+        "period": "2024 - 2024",
+        "position": "Full Stack Developer",
+        "resp1": "Built responsive web applications from scratch",
+        "resp2": "Collaborated with clients to understand their needs and deliver tailored solutions",
+        "resp3": "Deployed and maintained applications on cloud platforms"
+      },
+      "exp3": {
+        "company": "Codecool Kft.",
+        "description": "Started my journey as a developer with a full stack development course.",
+        "period": "2023 - 2024",
+        "position": "Junior Full Stack Developer",
+        "resp1": "Learned full stack and web development fundamentals",
+        "resp2": "Learned how to work together as part of a development team",
+        "resp3": "Participated in code reviews and pair programming"
+      },
+      "subtitle": "Where I've worked and what I delivered there. The downloadable CV has the full details.",
+      "title": "Work experience"
+    },
+    "skills": {
+      "title": "Tech stack",
+      "subtitle": "The languages, frameworks and tools I work with every day, with my strongest ones highlighted.",
+      "core": "Main stack",
+      "groups": {
+        "programming": "Programming",
+        "frameworks": "Frameworks",
+        "devops": "DevOps",
+        "databases": "Databases",
+        "soft": "Soft skills"
+      },
+      "items": {
+        "cicd": "CI/CD pipelines",
+        "redundantInfra": "Redundant, highly available infrastructure",
+        "ownership": "Ownership",
+        "communication": "Communication",
+        "collaboration": "Collaboration",
+        "problemSolving": "Problem-solving",
+        "adaptability": "Adaptability",
+        "empathy": "Empathy"
+      },
+      "languagesTitle": "Languages",
+      "languages": {
+        "hungarian": "Hungarian",
+        "english": "English",
+        "spanish": "Spanish"
+      },
+      "levels": {
+        "native": "Native",
+        "fluent": "Fluent",
+        "basic": "Basic"
+      }
+    },
+    "profile": {
+      "aboutMe": "I'm a {{age}}-year-old full-stack developer who takes products from the first architecture sketch all the way to web and native mobile releases. I also set up the CI/CD pipelines and infrastructure that keep them running. I've led large data migrations, launched public-facing platforms and integrated AI into existing systems. I work just as comfortably with developers as with non-technical colleagues, and I care most about building things that genuinely help the people who use them.",
+      "alt": "Portrait of Bokor Ármin",
+      "title": "About me",
+      "traits": {
+        "endToEnd": {
+          "title": "End-to-end delivery",
+          "text": "From the first architecture sketch to a live product."
+        },
+        "webMobile": {
+          "title": "Web & mobile",
+          "text": "React on the web, native iOS and Android apps with Capacitor."
+        },
+        "devops": {
+          "title": "DevOps & CI/CD",
+          "text": "Every change built, tested and shipped automatically."
+        }
+      }
+    },
+    "hero": {
+      "greeting": "Hi, I'm",
+      "intro": "Full-stack developer in Budapest. I build web and mobile apps end to end, along with the CI/CD and infrastructure behind them. This page is my CV: where I've worked, what I've delivered, and how to reach me.",
+      "ctaContact": "Get in touch",
+      "stackLabel": "My stack, layer by layer"
+    },
+    "contact": {
+      "title": "Looking for a",
+      "titleAccent": "developer?",
+      "subtitle": "Hiring, or have a project in mind? Email or call me. My full CV is ready to download below.",
+      "copy": "Copy email",
+      "copied": "Copied!",
+      "error": "The PDF could not be created. Please try again."
+    }
+  }
+}

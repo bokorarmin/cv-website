@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "title": "Bokor Ármin – Full-stack fejlesztő, Budapest",
+    "description": "Bokor Ármin budapesti full-stack fejlesztő. Web- és mobilalkalmazások TypeScript, React és NestJS alapon, CI/CD-vel és redundáns infrastruktúrával. Töltsd le az önéletrajzot.",
+    "jobTitle": "Full-stack fejlesztő"
+  },
+  "footer": {
+    "copyright": "© {{year}} Bokor Ármin. Minden jog fenntartva.",
+    "downloadCV": "Önéletrajz letöltése",
+    "socials": {
+      "email": "E-mail",
+      "github": "GitHub",
+      "linkedin": "LinkedIn",
+      "phone": "Telefon"
+    },
+    "tagline": "Full Stack fejlesztő",
+    "backToTop": "Vissza a tetejére"
+  },
+  "header": {
+    "navItems": {
+      "title": {
+        "experience": "Tapasztalat",
+        "footer": "Kapcsolat",
+        "profile": "Profil",
+        "skills": "Készségek"
+      }
+    },
+    "menu": "Menü",
+    "close": "Bezárás",
+    "skipToContent": "Ugrás a tartalomra",
+    "language": "Nyelv",
+    "toggleTheme": "Váltás világos és sötét téma között"
+  },
+  "landing": {
+    "experience": {
+      "exp0": {
+        "company": "Giggle",
+        "position": "Lead szoftverfejlesztő",
+        "period": "2026. április – Jelenleg",
+        "description": "A cég belső fejlesztőjeként vezetem a fejlesztést — a terméket teljes egészében én viszem, és koordinálom a külsős fejlesztőket, amikor a csapat bővül.",
+        "resp1": "A platform technikai irányának felelőse: architektúra, kódminőség, kiadások és a napi fejlesztés",
+        "resp2": "Külsős fejlesztők munkájának koordinálása és review-ja, hogy a fejlesztés a termékcélokkal összhangban haladjon",
+        "resp3": "A teljes alkalmazás infrastruktúrájának korszerűsítése redundáns, single point of failure nélküli felépítésre, a megbízhatóság és skálázhatóság érdekében",
+        "resp4": "CI/CD pipeline-ok és konténerizált (Docker) telepítések kiépítése, hogy minden változtatás automatikusan buildelődjön, tesztelődjön és élesedjen"
+      },
+      "exp1": {
+        "company": "Terc Kft.",
+        "description": "A modern építőipar fejlesztése egy víziótól indulva.",
+        "period": "2024 – 2026. május",
+        "position": "Full Stack fejlesztő",
+        "resp1": "Skálázható webalkalmazások tervezése és fejlesztése",
+        "resp2": "Több MVP és később éles rendszerré fejlődő alkalmazás megvalósítása egy kezdeti vízió alapján",
+        "resp3": "Gépi tanulási modellek integrálása alkalmazásokba adattudósokkal együttműködve"
+      },
+      "exp2": {
+        "company": "Világszép Alapítvány",
+        "description": "Házon belüli webalkalmazás fejlesztése a nonprofit szervezet működésének egyszerűsítésére.",
+        "period": "2024 – 2024",
+        "position": "Full Stack fejlesztő",
+        "resp1": "Reszponzív webalkalmazások fejlesztése az alapoktól",
+        "resp2": "Együttműködés az ügyfelekkel az igények felméréséhez és személyre szabott megoldások szállításához",
+        "resp3": "Alkalmazások telepítése és karbantartása felhőalapú platformokon"
+      },
+      "exp3": {
+        "company": "Codecool Kft.",
+        "description": "Fejlesztői pályafutásom kezdete egy intenzív full stack képzéssel.",
+        "period": "2023 – 2024",
+        "position": "Junior Full Stack fejlesztő",
+        "resp1": "A full stack és webfejlesztés alapjainak elsajátítása",
+        "resp2": "Hatékony csapatmunka és együttműködés gyakorlása",
+        "resp3": "Részvétel kódfelülvizsgálatokon és páros programozásban"
+      },
+      "subtitle": "Hol dolgoztam, és mit szállítottam le ott. A letölthető önéletrajzban minden részlet megtalálható.",
+      "title": "Munkatapasztalat"
+    },
+    "skills": {
+      "title": "Technológiák",
+      "subtitle": "A nyelvek, keretrendszerek és eszközök, amelyekkel nap mint nap dolgozom. A legerősebbek kiemelve.",
+      "core": "Fő stack",
+      "groups": {
+        "programming": "Programozás",
+        "frameworks": "Keretrendszerek",
+        "devops": "DevOps",
+        "databases": "Adatbázisok",
+        "soft": "Soft skillek"
+      },
+      "items": {
+        "cicd": "CI/CD folyamatok",
+        "redundantInfra": "Redundáns, magas rendelkezésre állású infrastruktúra",
+        "ownership": "Felelősségvállalás",
+        "communication": "Kommunikáció",
+        "collaboration": "Együttműködés",
+        "problemSolving": "Problémamegoldás",
+        "adaptability": "Alkalmazkodóképesség",
+        "empathy": "Empátia"
+      },
+      "languagesTitle": "Nyelvek",
+      "languages": {
+        "hungarian": "Magyar",
+        "english": "Angol",
+        "spanish": "Spanyol"
+      },
+      "levels": {
+        "native": "Anyanyelv",
+        "fluent": "Folyékony",
+        "basic": "Alapfok"
+      }
+    },
+    "profile": {
+      "aboutMe": "{{age}} éves full-stack fejlesztő vagyok, aki az első architektúra-vázlattól egészen a webes és natív mobilos kiadásig viszi végig a termékeket. A futtatásukhoz szükséges CI/CD-folyamatokat és infrastruktúrát is én állítom fel. Vezettem nagy adatmigrációt, indítottam publikus platformokat, és integráltam AI-t meglévő rendszerekbe. Ugyanolyan jól együttműködöm fejlesztőkkel, mint nem technikai kollégákkal, és az a legfontosabb számomra, hogy olyat építsek, ami valóban segít a felhasználóknak.",
+      "alt": "Bokor Ármin portréja",
+      "title": "Rólam",
+      "traits": {
+        "endToEnd": {
+          "title": "Teljes fejlesztési ciklus",
+          "text": "Az első architektúra-vázlattól az éles termékig."
+        },
+        "webMobile": {
+          "title": "Web és mobil",
+          "text": "React a weben, natív iOS- és Android-appok Capacitorral."
+        },
+        "devops": {
+          "title": "DevOps és CI/CD",
+          "text": "Minden változtatás automatikusan buildelődik, tesztelődik és élesedik."
+        }
+      }
+    },
+    "hero": {
+      "greeting": "Szia, én vagyok",
+      "intro": "Full-stack fejlesztő vagyok Budapesten. Web- és mobilalkalmazásokat építek az elejétől a végéig, a mögöttük futó CI/CD-vel és infrastruktúrával együtt. Ez az oldal az önéletrajzom: hol dolgoztam, mit szállítottam le, és hogyan érsz el.",
+      "ctaContact": "Írj nekem",
+      "stackLabel": "A stackem rétegről rétegre"
+    },
+    "contact": {
+      "title": "Fejlesztőt",
+      "titleAccent": "keresel?",
+      "subtitle": "Csapatot bővítesz, vagy van egy projekted? Írj e-mailt vagy hívj fel. A teljes önéletrajzom lent letölthető.",
+      "copy": "E-mail-cím másolása",
+      "copied": "Másolva!",
+      "error": "A PDF nem készült el. Próbáld újra."
+    }
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "title": "Bokor Ármin – Développeur full-stack à Budapest",
+    "description": "Bokor Ármin est développeur full-stack à Budapest : applications web et mobiles avec TypeScript, React et NestJS, CI/CD et infrastructure redondante. CV à télécharger.",
+    "jobTitle": "Développeur full-stack"
+  },
+  "footer": {
+    "copyright": "© {{year}} Bokor Ármin. Tous droits réservés.",
+    "downloadCV": "Télécharger le CV",
+    "socials": {
+      "email": "Email",
+      "github": "GitHub",
+      "linkedin": "LinkedIn",
+      "phone": "Téléphone"
+    },
+    "tagline": "Développeur Full Stack",
+    "backToTop": "Retour en haut"
+  },
+  "header": {
+    "navItems": {
+      "title": {
+        "experience": "Expérience",
+        "footer": "Contact",
+        "profile": "Profil",
+        "skills": "Compétences"
+      }
+    },
+    "menu": "Menu",
+    "close": "Fermer",
+    "skipToContent": "Aller au contenu",
+    "language": "Langue",
+    "toggleTheme": "Basculer entre clair et sombre"
+  },
+  "landing": {
+    "experience": {
+      "exp0": {
+        "company": "Giggle",
+        "position": "Lead Développeur",
+        "period": "Avril 2026 – Aujourd’hui",
+        "description": "Je dirige le développement en tant qu’ingénieur interne de l’entreprise — responsable du produit de bout en bout et coordinateur des développeurs externes lorsque l’équipe s’agrandit.",
+        "resp1": "Responsable de la direction technique de la plateforme : architecture, qualité du code, mises en production et développement quotidien",
+        "resp2": "Coordination et revue du travail des développeurs externes pour garder la livraison alignée sur les objectifs produit",
+        "resp3": "Modernisation de l’infrastructure de toute l’application vers une architecture redondante sans point de défaillance unique, pensée pour la fiabilité et la montée en charge",
+        "resp4": "Mise en place de pipelines CI/CD et de déploiements conteneurisés (Docker), pour que chaque changement soit construit, testé et livré automatiquement"
+      },
+      "exp1": {
+        "company": "Terc Kft.",
+        "description": "Moderniser l’industrie de la construction, une vision à la fois.",
+        "period": "2024 – Mai 2026",
+        "position": "Développeur Full Stack",
+        "resp1": "Conception et développement d’applications web évolutives",
+        "resp2": "Création de plusieurs MVP et applications prêtes pour la production à partir d’une vision initiale",
+        "resp3": "Collaboration avec des data scientists pour intégrer des modèles de machine learning dans les applications"
+      },
+      "exp2": {
+        "company": "Fondation Világszép",
+        "description": "Création d’une application web interne pour optimiser les opérations d’une organisation à but non lucratif.",
+        "period": "2024 - 2024",
+        "position": "Développeur Full Stack",
+        "resp1": "Développement d’applications web responsives depuis zéro",
+        "resp2": "Collaboration avec les clients pour comprendre leurs besoins et fournir des solutions sur mesure",
+        "resp3": "Déploiement et maintenance d’applications sur des plateformes cloud"
+      },
+      "exp3": {
+        "company": "Codecool Kft.",
+        "description": "Début de mon parcours de développeur avec une formation en développement full stack.",
+        "period": "2023 - 2024",
+        "position": "Développeur Full Stack Junior",
+        "resp1": "Apprentissage des bases du développement full stack et du développement web",
+        "resp2": "Apprentissage du travail d’équipe au sein d’un groupe de développement",
+        "resp3": "Participation à des revues de code et à du pair programming"
+      },
+      "subtitle": "Où j’ai travaillé et ce que j’y ai livré. Tous les détails figurent dans le CV à télécharger.",
+      "title": "Expérience professionnelle"
+    },
+    "skills": {
+      "title": "Stack technique",
+      "subtitle": "Les langages, frameworks et outils que j’utilise au quotidien, avec mes points forts mis en avant.",
+      "core": "Stack principale",
+      "groups": {
+        "programming": "Programmation",
+        "frameworks": "Frameworks",
+        "devops": "DevOps",
+        "databases": "Bases de données",
+        "soft": "Savoir-être"
+      },
+      "items": {
+        "cicd": "Pipelines CI/CD",
+        "redundantInfra": "Infrastructure redondante à haute disponibilité",
+        "ownership": "Sens des responsabilités",
+        "communication": "Communication",
+        "collaboration": "Travail d’équipe",
+        "problemSolving": "Résolution de problèmes",
+        "adaptability": "Adaptabilité",
+        "empathy": "Empathie"
+      },
+      "languagesTitle": "Langues",
+      "languages": {
+        "hungarian": "Hongrois",
+        "english": "Anglais",
+        "spanish": "Espagnol"
+      },
+      "levels": {
+        "native": "Langue maternelle",
+        "fluent": "Courant",
+        "basic": "Notions"
+      }
+    },
+    "profile": {
+      "aboutMe": "Je suis un développeur full-stack de {{age}} ans qui mène les produits du premier schéma d’architecture jusqu’à leur mise en ligne sur le web et en application mobile native. Je mets aussi en place les pipelines CI/CD et l’infrastructure qui les font tourner. J’ai dirigé d’importantes migrations de données, lancé des plateformes publiques et intégré l’IA dans des systèmes existants. Je travaille aussi aisément avec des développeurs qu’avec des collègues non techniques, et ce qui compte le plus pour moi, c’est de construire des outils qui aident vraiment leurs utilisateurs.",
+      "alt": "Portrait de Bokor Ármin",
+      "title": "À propos de moi",
+      "traits": {
+        "endToEnd": {
+          "title": "Livraison de bout en bout",
+          "text": "Du premier schéma d’architecture au produit en ligne."
+        },
+        "webMobile": {
+          "title": "Web et mobile",
+          "text": "React sur le web, applications iOS et Android natives avec Capacitor."
+        },
+        "devops": {
+          "title": "DevOps et CI/CD",
+          "text": "Chaque modification est compilée, testée et livrée automatiquement."
+        }
+      }
+    },
+    "hero": {
+      "greeting": "Bonjour, je suis",
+      "intro": "Développeur full-stack à Budapest. Je conçois des applications web et mobiles de bout en bout, ainsi que le CI/CD et l’infrastructure qui les font tourner. Cette page est mon CV : où j’ai travaillé, ce que j’ai livré et comment me joindre.",
+      "ctaContact": "Me contacter",
+      "stackLabel": "Ma stack, couche par couche"
+    },
+    "contact": {
+      "title": "Vous cherchez un",
+      "titleAccent": "développeur ?",
+      "subtitle": "Vous recrutez ou avez un projet en tête ? Écrivez-moi ou appelez-moi. Mon CV complet est à télécharger ci-dessous.",
+      "copy": "Copier l’e-mail",
+      "copied": "Copié !",
+      "error": "Le PDF n’a pas pu être créé. Veuillez réessayer."
+    }
+  }
+}
